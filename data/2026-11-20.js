@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-20"]={
  "date": "2026-11-20",
- "updated": "12:17",
+ "updated": "11:30",
  "items": [
   {
    "t": "台灣「九合一」選舉：有哪些看點？藍綠勝負如何影響2028大選佈局？",
