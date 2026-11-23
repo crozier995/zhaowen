@@ -1,7 +1,87 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-22"]={
  "date": "2026-11-22",
- "updated": "11:30",
+ "updated": "12:01",
  "items": [
+  {
+   "t": "Anthropic 到 2028 年使用的电力 98% 来自化石燃料",
+   "url": "https://www.solidot.org/story?sid=85959",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-11-22T23:32:03+08:00",
+   "sum": "美国的 AI 数据中心越来越依赖自己的发电设施供电，而这些发电设施基本上绝大多数使用化石燃料。目前规划中的数据中心发电设施装机容量高达 177 GW——足以满足美国 65% 家庭的用电需求。研究人员调查了刚刚上市的 AI 公司 Anthropic 的用电需求。他们发现 Anthropic 未在美国承诺使用任何可再生能源，它近期斥资 34 亿美元承诺采购 1.7 GW 的燃气发电设备。与 Anthropic 签署算力合同的美国数据中心提供商绝大部分将使用化石燃料提供电力。研究人员估计，到 2028 年 Anthropic 约 87% 的电力将来自天然气，11% 来自煤炭。Anthropic 数据 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "Waymo 无人驾驶出租车因旧金山洪水而陷入困境",
+   "url": "https://www.solidot.org/story?sid=85958",
+   "src": "Solidot",
+   "cat": "社会",
+   "ts": "2026-11-22T20:01:39+08:00",
+   "sum": "无人驾驶汽车暂时还无法应付洪水淹没道路的情况：今年早些时候 Waymo 的无人驾驶出租车因亚特兰大的洪水而受困；本周旧金山遭遇强降雨，多处街道被淹，这也导致了多辆 Waymo 汽车受困。Golden Gate Park Panhandle 旁的 Oak 街有两条车道被淹，积水从井盖涌出，Waymo 汽车停在了井盖前，堵住了一条可通行的车道，迫使后面的汽车从水更深的车道绕路。一名 Waymo 乘客搭乘出租车从 North Beach 到 Mission Bay，整个行程耗时一个半小时，无人出租车遭遇积水路段先后靠边停车约 10 次。Waymo 随后暂停了当天所有服务。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "地球捕获了一颗迷你月球",
+   "url": "https://www.solidot.org/story?sid=85957",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-11-22T18:31:07+08:00",
+   "sum": "地球引力在今年四月捕获了一颗迷你小行星。这颗直径约 2 米的迷你月球将在地球轨道上一直停留到 12 月初，之后它将摆脱地球引力继续沿着绕太阳的轨道运行。由于其极其微小且暗淡，天文学家花了数周时间才确认它并非报废的人造卫星或卫星碎片。负责跟踪太阳系内小行星、彗星等天体的国际天文学联合会小行星中心在 10 月下旬将其命名为 2026 QQ8。地球其实并不缺乏迷你月球，天文学家曾多次用该名称描述被地球引力捕获的小行星：在地球轨道上停留约一年的 2006 RH120，绕地球运行约三年 2020 CD3。小行星中心主任 Matthew Payne 表示， 平均而言，在任何给定时刻，地球附近很可能存在类似 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "丰田尼桑本田同意标准化零部件以降低成本",
+   "url": "https://www.solidot.org/story?sid=85956",
+   "src": "Solidot",
+   "cat": "生活",
+   "ts": "2026-11-22T18:05:07+08:00",
+   "sum": "日本三大汽车制造商丰田、尼桑和本田同意推进零部件标准化以降低制造成本。短期内标准化工作将从三个方面入手：统一钢材的质量标准、规范塑料和树脂的相关技术要求，统一线束的颜色编码方案。未来标准化范围将扩大至整车的更多零部件。选择这三个方面作为首批标准化对象，是因为它们通常不被消费者注意到，不会影响各大品牌的身份认同。而这三个方面在汽车制造商的生产成本中占比较大，采取标准化能带来立竿见影的成本削减效果。日本汽车制造商正面临来自中国汽车制造商日益激烈的竞争。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "菲律賓寵物火葬場醜聞：死去貓狗屍體出現在直播畫面中",
+   "url": "https://www.bbc.com/zhongwen/articles/cv62pjg5d533o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-22T16:57:48+08:00",
+   "sum": "許多傷心的菲律賓人面臨著一個令人痛心的現實：他們的寵物能並沒有得到應有的葬禮",
+   "img": "data/img/2026-11-22_04.jpg",
+   "comment": ""
+  },
+  {
+   "t": "凱特王妃在BBC紀錄片《療癒》中談癌症如何改變了她",
+   "url": "https://www.bbc.com/zhongwen/articles/crn4kj25vqlyo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-22T15:39:24+08:00",
+   "sum": "凱特王妃在紀錄片的片段中說道。這部片記錄了她對疾病與康復過程的私人想法。",
+   "img": "data/img/2026-11-22_05.jpg",
+   "comment": ""
+  },
+  {
+   "t": "以毒攻毒？道路安全研究人員找 《GTA》幫忙",
+   "url": "https://www.bbc.com/zhongwen/articles/c8p3vdpxwk5xo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "游戏",
+   "ts": "2026-11-22T14:19:03+08:00",
+   "sum": "《俠盜獵車手》（GTA）系列中，玩家駕車在虛構城市裡橫衝直撞、大肆破壞，本來就是遊戲樂趣之一。但研究人員卻有不同想法。",
+   "img": "data/img/2026-11-22_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
+   "url": "https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-22T11:46:29+08:00",
+   "sum": "週四美國、中國和俄羅斯領導人的會晤將為普京（普丁）提供一個重要的舞台——但這並不會讓他離贏得烏克蘭戰爭更近一步。",
+   "img": "data/img/2026-11-22_07.jpg",
+   "comment": ""
+  },
   {
    "t": "特斯拉 FSD v15 全新可视化 UI 引热议，消息称是在硬件劣势的情况做了 3D 高斯全场景重建",
    "url": "https://www.ithome.com/1/030/555.htm",
@@ -153,16 +233,6 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-22"]={
    "comment": ""
   },
   {
-   "t": "分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
-   "url": "https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss",
-   "src": "BBC中文",
-   "cat": "世界",
-   "ts": "2026-11-22T10:11:02+08:00",
-   "sum": "週四美國、中國和俄羅斯領導人的會晤將為普京（普丁）提供一個重要的舞台——但這並不會讓他離贏得烏克蘭戰爭更近一步。",
-   "img": "data/img/2026-11-22_15.jpg",
-   "comment": ""
-  },
-  {
    "t": "2026 脑机接口报告：全球企业增至 1175 家，中国三大城市群集聚 190 余家",
    "url": "https://www.ithome.com/1/030/545.htm",
    "src": "IT之家",
@@ -249,7 +319,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-22"]={
    "cat": "世界",
    "ts": "2026-11-22T09:30:51+08:00",
    "sum": "地球迎來新迷你衛星，體積極小且僅短暫繞行。同時存在準衛星與幽靈衛星等暫時天體，但皆遠不及月球，也無危險。",
-   "img": "data/img/2026-11-22_24.jpg",
+   "img": "data/img/2026-11-22_31.jpg",
    "comment": ""
   },
   {
@@ -282,163 +352,5 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-22"]={
    "img": "data/img/2026-11-22_27.jpg",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "羽绒服生意变天了",
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%94%9F%E6%84%8F%E5%8F%98%E5%A4%A9%E4%BA%86",
-    "heat": "118万"
-   },
-   {
-    "t": "央视揭秘网络女主播真实生态",
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%8F%AD%E7%A7%98%E7%BD%91%E7%BB%9C%E5%A5%B3%E4%B8%BB%E6%92%AD%E7%9C%9F%E5%AE%9E%E7%94%9F%E6%80%81",
-    "heat": "84万"
-   },
-   {
-    "t": "从琼崖烽火到开放自贸港",
-    "url": "https://s.weibo.com/weibo?q=%E4%BB%8E%E7%90%BC%E5%B4%96%E7%83%BD%E7%81%AB%E5%88%B0%E5%BC%80%E6%94%BE%E8%87%AA%E8%B4%B8%E6%B8%AF",
-    "heat": "70万"
-   },
-   {
-    "t": "这居然是王子璇",
-    "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E5%B1%85%E7%84%B6%E6%98%AF%E7%8E%8B%E5%AD%90%E7%92%87",
-    "heat": "61万"
-   },
-   {
-    "t": "朱瞻基 扫黄",
-    "url": "https://s.weibo.com/weibo?q=%E6%9C%B1%E7%9E%BB%E5%9F%BA%20%E6%89%AB%E9%BB%84",
-    "heat": "45万"
-   },
-   {
-    "t": "张雪峰的接班人武亮回母校演讲",
-    "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E7%9A%84%E6%8E%A5%E7%8F%AD%E4%BA%BA%E6%AD%A6%E4%BA%AE%E5%9B%9E%E6%AF%8D%E6%A0%A1%E6%BC%94%E8%AE%B2",
-    "heat": "45万"
-   },
-   {
-    "t": "余文乐躯体化严重到不能开车",
-    "url": "https://s.weibo.com/weibo?q=%E4%BD%99%E6%96%87%E4%B9%90%E8%BA%AF%E4%BD%93%E5%8C%96%E4%B8%A5%E9%87%8D%E5%88%B0%E4%B8%8D%E8%83%BD%E5%BC%80%E8%BD%A6",
-    "heat": "42万"
-   },
-   {
-    "t": "金价",
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7",
-    "heat": "39万"
-   },
-   {
-    "t": "金价连跌想买想卖的都急了",
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E8%BF%9E%E8%B7%8C%E6%83%B3%E4%B9%B0%E6%83%B3%E5%8D%96%E7%9A%84%E9%83%BD%E6%80%A5%E4%BA%86",
-    "heat": "29万"
-   },
-   {
-    "t": "日媒逐帧解析特朗普无视高市",
-    "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E5%AA%92%E9%80%90%E5%B8%A7%E8%A7%A3%E6%9E%90%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%A0%E8%A7%86%E9%AB%98%E5%B8%82",
-    "heat": "27万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "多国领导人就一个中国原则明确表态",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%B0%B1%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E5%8E%9F%E5%88%99%E6%98%8E%E7%A1%AE%E8%A1%A8%E6%80%81",
-    "heat": ""
-   },
-   {
-    "t": "秦牧灵兵初露锋芒",
-    "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7%E7%81%B5%E5%85%B5%E5%88%9D%E9%9C%B2%E9%94%8B%E8%8A%92",
-    "heat": ""
-   },
-   {
-    "t": "BLG庆功饭堂夜全回顾",
-    "url": "https://search.bilibili.com/all?keyword=BLG%E5%BA%86%E5%8A%9F%E9%A5%AD%E5%A0%82%E5%A4%9C%E5%85%A8%E5%9B%9E%E9%A1%BE",
-    "heat": ""
-   },
-   {
-    "t": "OpenAI真的能攻克P=NP吗",
-    "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%9C%9F%E7%9A%84%E8%83%BD%E6%94%BB%E5%85%8BP%3DNP%E5%90%97",
-    "heat": ""
-   },
-   {
-    "t": "Lean社区确认黎曼猜想通过验证",
-    "url": "https://search.bilibili.com/all?keyword=Lean%E7%A4%BE%E5%8C%BA%E7%A1%AE%E8%AE%A4%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E9%80%9A%E8%BF%87%E9%AA%8C%E8%AF%81",
-    "heat": ""
-   },
-   {
-    "t": "章鱼哥版烂奇迹",
-    "url": "https://search.bilibili.com/all?keyword=%E7%AB%A0%E9%B1%BC%E5%93%A5%E7%89%88%E7%83%82%E5%A5%87%E8%BF%B9",
-    "heat": ""
-   },
-   {
-    "t": "超凡之爱蜘蛛侠格温版",
-    "url": "https://search.bilibili.com/all?keyword=%E8%B6%85%E5%87%A1%E4%B9%8B%E7%88%B1%E8%9C%98%E8%9B%9B%E4%BE%A0%E6%A0%BC%E6%B8%A9%E7%89%88",
-    "heat": ""
-   },
-   {
-    "t": "塞维利亚1-1皇家贝蒂斯",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A1-1%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF",
-    "heat": ""
-   },
-   {
-    "t": "花5000元与峰哥共进晚餐",
-    "url": "https://search.bilibili.com/all?keyword=%E8%8A%B15000%E5%85%83%E4%B8%8E%E5%B3%B0%E5%93%A5%E5%85%B1%E8%BF%9B%E6%99%9A%E9%A4%90",
-    "heat": ""
-   },
-   {
-    "t": "丘成桐回应AI证明黎曼猜想",
-    "url": "https://search.bilibili.com/all?keyword=%E4%B8%98%E6%88%90%E6%A1%90%E5%9B%9E%E5%BA%94AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "为推动亚太合作行稳致远指明方向",
-    "url": "https://m.baidu.com/s?word=%E4%B8%BA%E6%8E%A8%E5%8A%A8%E4%BA%9A%E5%A4%AA%E5%90%88%E4%BD%9C%E8%A1%8C%E7%A8%B3%E8%87%B4%E8%BF%9C%E6%8C%87%E6%98%8E%E6%96%B9%E5%90%91&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "金价跌势凌厉 多家银行发紧急提示",
-    "url": "https://m.baidu.com/s?word=%E9%87%91%E4%BB%B7%E8%B7%8C%E5%8A%BF%E5%87%8C%E5%8E%89+%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%8F%91%E7%B4%A7%E6%80%A5%E6%8F%90%E7%A4%BA&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“不知道她没满14岁”不能成挡箭牌",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E7%9F%A5%E9%81%93%E5%A5%B9%E6%B2%A1%E6%BB%A114%E5%B2%81%E2%80%9D%E4%B8%8D%E8%83%BD%E6%88%90%E6%8C%A1%E7%AE%AD%E7%89%8C&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "APEC“中国年”留下这些珍贵瞬间",
-    "url": "https://m.baidu.com/s?word=APEC%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E2%80%9D%E7%95%99%E4%B8%8B%E8%BF%99%E4%BA%9B%E7%8F%8D%E8%B4%B5%E7%9E%AC%E9%97%B4&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "山东有村子推行去世到安葬不超24小时",
-    "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%9C%E6%9C%89%E6%9D%91%E5%AD%90%E6%8E%A8%E8%A1%8C%E5%8E%BB%E4%B8%96%E5%88%B0%E5%AE%89%E8%91%AC%E4%B8%8D%E8%B6%8524%E5%B0%8F%E6%97%B6&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "为追求愉悦感男孩一次吃20片药进医院",
-    "url": "https://m.baidu.com/s?word=%E4%B8%BA%E8%BF%BD%E6%B1%82%E6%84%89%E6%82%A6%E6%84%9F%E7%94%B7%E5%AD%A9%E4%B8%80%E6%AC%A1%E5%90%8320%E7%89%87%E8%8D%AF%E8%BF%9B%E5%8C%BB%E9%99%A2&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "特朗普回应深圳乘车时不拉窗帘",
-    "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E6%B7%B1%E5%9C%B3%E4%B9%98%E8%BD%A6%E6%97%B6%E4%B8%8D%E6%8B%89%E7%AA%97%E5%B8%98&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "小雪养生 做好这几件事很重要",
-    "url": "https://m.baidu.com/s?word=%E5%B0%8F%E9%9B%AA%E5%85%BB%E7%94%9F+%E5%81%9A%E5%A5%BD%E8%BF%99%E5%87%A0%E4%BB%B6%E4%BA%8B%E5%BE%88%E9%87%8D%E8%A6%81&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "十年后重看《欢乐颂》比恨海情天还好嗑",
-    "url": "https://m.baidu.com/s?word=%E5%8D%81%E5%B9%B4%E5%90%8E%E9%87%8D%E7%9C%8B%E3%80%8A%E6%AC%A2%E4%B9%90%E9%A2%82%E3%80%8B%E6%AF%94%E6%81%A8%E6%B5%B7%E6%83%85%E5%A4%A9%E8%BF%98%E5%A5%BD%E5%97%91&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "特朗普晒和普京深圳会晤照片",
-    "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E6%99%92%E5%92%8C%E6%99%AE%E4%BA%AC%E6%B7%B1%E5%9C%B3%E4%BC%9A%E6%99%A4%E7%85%A7%E7%89%87&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
