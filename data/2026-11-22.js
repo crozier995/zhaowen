@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-22"]={
  "date": "2026-11-22",
- "updated": "12:01",
+ "updated": "15:06",
  "items": [
   {
    "t": "Anthropic 到 2028 年使用的电力 98% 来自化石燃料",
