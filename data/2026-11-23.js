@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-23"]={
  "date": "2026-11-23",
- "updated": "15:06",
+ "updated": "13:41",
  "items": [
   {
    "t": "CachyOS 支持 Easy Anti-Cheat v2",
@@ -44,6 +44,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-23"]={
   },
   {
    "t": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
+   "url": "https://www.ifanr.com/1691103?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-11-23T22:50:12+08:00",
+   "sum": "皮衣战神回宫 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
    "url": "https://www.ifanr.com/1691103?utm_source=rss&utm_medium=rss&utm_campaign=",
    "src": "爱范儿",
    "cat": "科技",
@@ -69,6 +79,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-23"]={
    "cat": "科学",
    "ts": "2026-11-23T22:30:59+08:00",
    "sum": "仅仅过了 10 天，英伟达宣布重新任命黄仁勋为总裁兼 CEO，重返董事会。董事会主席 Harvey C. Jones 在声明中称，董事会认为黄仁勋是领导英伟达的合适人选，他的复职符合股东、员工、合作伙伴和客户的最大利益。我们对黄仁勋充满信心，期待在他重掌公司领导权后与他携手共事。我们还要感谢 Colette Kress，她在担任临时 CEO 期间表现出色，她也将继续履行其作为英伟达首席财务官的职责。Jones 也将继续担任董事会主席。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过",
+   "url": "https://www.ifanr.com/1691096?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-11-23T22:30:00+08:00",
+   "sum": "黄仁勋回来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "img": "",
    "comment": ""
   },
