@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-24"]={
  "date": "2026-11-24",
- "updated": "13:41",
+ "updated": "13:29",
  "items": [
   {
    "t": "东北积雪天数预计将会显著减少",
@@ -23,7 +23,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-24"]={
    "comment": ""
   },
   {
-   "t": "陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄",
+   "t": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
    "url": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
    "src": "BBC中文",
    "cat": "世界",
