@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-25"]={
  "date": "2026-11-25",
- "updated": "13:29",
+ "updated": "13:22",
  "items": [
   {
    "t": "EA Sports FC 利用 AI 数字重现已故解说员 John Motson 的声音",
