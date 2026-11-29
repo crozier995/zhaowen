@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-27"]={
  "date": "2026-11-27",
- "updated": "12:58",
+ "updated": "11:56",
  "items": [
   {
    "t": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
