@@ -1,7 +1,87 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-29"]={
  "date": "2026-11-29",
- "updated": "11:56",
+ "updated": "12:31",
  "items": [
+  {
+   "t": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1",
+   "url": "https://www.gcores.com/radios/222592",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-11-29T23:00:00+08:00",
+   "sum": "本期时间轴制作：猪猪米 我们开始读威廉·吉布森的赛博朋克科幻作品《虚拟偶像爱朵露》，这是“桥三部曲”的第二部。在这部作品中，吉布森描绘了一种有趣的处于技术奇点前的人类社会状态，在这里，著名摇滚明星会爱上网络中诞生的智能，高科技低生活的混乱日常，会呈现出不同的质感。 为了理解这一本成书于1996年的作品，我们可能还需要理解威廉·吉布森的文本风格和他的表达特点，在导读之后，我们会开启这个扑朔迷离的故事，开始我们稀里糊涂的第一期。",
+   "img": "data/img/2026-11-29_00.jpg",
+   "comment": ""
+  },
+  {
+   "t": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-29T22:12:01+08:00",
+   "sum": "台灣「九合一」地方選舉落幕，國民黨守住雙北，民進黨則擴大地方執政版圖。選後有人歡慶、有人失望，學者認為藍綠各有斬獲，而蔣萬安、沈伯洋等新生代政治人物的表現，也為2028年總統大選增添變數。",
+   "img": "data/img/2026-11-29_01.jpg",
+   "comment": ""
+  },
+  {
+   "t": "天文学家在月球表面下发现巨大隧道证据",
+   "url": "https://www.solidot.org/story?sid=86022",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-11-29T20:44:08+08:00",
+   "sum": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan； …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+   "url": "https://www.solidot.org/story?sid=86021",
+   "src": "Solidot",
+   "cat": "游戏",
+   "ts": "2026-11-29T20:00:22+08:00",
+   "sum": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
+   "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-29T18:46:38+08:00",
+   "sum": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
+   "img": "data/img/2026-11-29_04.jpg",
+   "comment": ""
+  },
+  {
+   "t": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
+   "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-29T18:39:13+08:00",
+   "sum": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
+   "img": "data/img/2026-11-29_05.jpg",
+   "comment": ""
+  },
+  {
+   "t": "玩游戏最爽的，是在游戏里当日子人？【视频播客音频版】",
+   "url": "https://www.gcores.com/radios/222892",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-11-29T17:48:23+08:00",
+   "sum": "欢迎回到“核电波”！今天来聊聊为什么我们喜欢在游戏里过日子？ 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma",
+   "img": "data/img/2026-11-29_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+   "url": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-11-29T12:35:13+08:00",
+   "sum": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
+   "img": "data/img/2026-11-29_07.jpg",
+   "comment": ""
+  },
   {
    "t": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
    "url": "https://www.jiemian.com/article/15386868.html",
@@ -10,6 +90,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-29"]={
    "ts": "2026-11-29T11:44:03+08:00",
    "sum": "以色列阿拉伯裔政党联合阿拉伯党领导人曼苏尔·阿巴斯11月28日晚在接受以色列第12频道电视台采访时，以间接方式认可了将巴勒斯坦伊斯兰抵抗运动（哈马斯）列为“恐怖组织”。阿巴斯在采访中谈及他所在政党共同发起的一项法案，以调查2023年10月7日哈马斯袭击事件，该法案将哈马斯称为“恐怖组织”。以色列媒体普遍将这段问答解读为阿巴斯“亲口承认哈马斯是恐怖组织”。（新华社）",
    "img": "data/img/2026-11-29_00.png",
+   "comment": ""
+  },
+  {
+   "t": "看BLG夺冠治愈坏情绪，玩《团战经理2》治愈低血压",
+   "url": "https://www.gcores.com/radios/222884",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-11-29T11:30:00+08:00",
+   "sum": "本期主播：蛋挞、小朱、野人 先给超游的好朋友知乎游戏吆喝一声～ 12月4号北京和12月6号上海有知名游戏制作人的分享活动～ 想报名的话去知乎搜“游戏制作人大师课”～ BLG夺冠这事儿超游还是挺关注的，之前超播报版块还在稳定更新的时候也没少聊，尤其是小朱和野人，算是电竞赛事很忠实的观众了，现在每周一更又恰逢主播有大作在玩儿，这个选题只能给大作让位了。 除了BLG夺冠，这次蛋老师也带来了《团战经理2》～因为游戏本身体量较小，游戏本来也很难展开撑满一期周六常规节目，所以就跟BLG夺冠拼个盘～并非凑数和仓促结束，望评论区勿喷～ 评论点赞转发订阅就是对超游的最大支持",
+   "img": "data/img/2026-11-29_09.jpg",
    "comment": ""
   },
   {
@@ -39,7 +129,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-29"]={
    "cat": "世界",
    "ts": "2026-11-29T11:22:09+08:00",
    "sum": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
-   "img": "data/img/2026-11-29_03.jpg",
+   "img": "data/img/2026-11-29_12.jpg",
    "comment": ""
   },
   {
@@ -253,172 +343,14 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-11-29"]={
    "comment": ""
   },
   {
-   "t": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+   "t": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
    "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
    "src": "BBC中文",
    "cat": "世界",
    "ts": "2026-11-29T02:21:05+08:00",
    "sum": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
-   "img": "data/img/2026-11-29_25.jpg",
+   "img": "data/img/2026-11-29_34.jpg",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "国考",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83",
-    "heat": "303万"
-   },
-   {
-    "t": "国考图推好难",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8%E5%A5%BD%E9%9A%BE",
-    "heat": "202万"
-   },
-   {
-    "t": "来自天宫的礼物即将抵达地球",
-    "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83",
-    "heat": "188万"
-   },
-   {
-    "t": "iPhoneDuo直播中爆屏",
-    "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F",
-    "heat": "184万"
-   },
-   {
-    "t": "国考难度",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6",
-    "heat": "112万"
-   },
-   {
-    "t": "霍启山娜然宣布恋情",
-    "url": "https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85",
-    "heat": "98万"
-   },
-   {
-    "t": "爷爷从来没有把刘星当成后孙",
-    "url": "https://s.weibo.com/weibo?q=%E7%88%B7%E7%88%B7%E4%BB%8E%E6%9D%A5%E6%B2%A1%E6%9C%89%E6%8A%8A%E5%88%98%E6%98%9F%E5%BD%93%E6%88%90%E5%90%8E%E5%AD%99",
-    "heat": "60万"
-   },
-   {
-    "t": "天霸首次无缘G赛",
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E9%A6%96%E6%AC%A1%E6%97%A0%E7%BC%98G%E8%B5%9B",
-    "heat": "51万"
-   },
-   {
-    "t": "A股明起实施重要调整",
-    "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4",
-    "heat": "50万"
-   },
-   {
-    "t": "后会友期剪辑删减争议",
-    "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%89%AA%E8%BE%91%E5%88%A0%E5%87%8F%E4%BA%89%E8%AE%AE",
-    "heat": "32万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "神23神24航天员完成在轨交接",
-    "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E23%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5",
-    "heat": ""
-   },
-   {
-    "t": "AI发展会催生出新岗位吗",
-    "url": "https://search.bilibili.com/all?keyword=AI%E5%8F%91%E5%B1%95%E4%BC%9A%E5%82%AC%E7%94%9F%E5%87%BA%E6%96%B0%E5%B2%97%E4%BD%8D%E5%90%97",
-    "heat": ""
-   },
-   {
-    "t": "小马哥国考申论考前急救包",
-    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E9%A9%AC%E5%93%A5%E5%9B%BD%E8%80%83%E7%94%B3%E8%AE%BA%E8%80%83%E5%89%8D%E6%80%A5%E6%95%91%E5%8C%85",
-    "heat": ""
-   },
-   {
-    "t": "AI大模型算法对抗大赛",
-    "url": "https://search.bilibili.com/all?keyword=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95%E5%AF%B9%E6%8A%97%E5%A4%A7%E8%B5%9B",
-    "heat": ""
-   },
-   {
-    "t": "首部电诈逃生纪实讲了什么",
-    "url": "https://search.bilibili.com/all?keyword=%E9%A6%96%E9%83%A8%E7%94%B5%E8%AF%88%E9%80%83%E7%94%9F%E7%BA%AA%E5%AE%9E%E8%AE%B2%E4%BA%86%E4%BB%80%E4%B9%88",
-    "heat": ""
-   },
-   {
-    "t": "画地为牢为何让观众自发站队",
-    "url": "https://search.bilibili.com/all?keyword=%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E4%B8%BA%E4%BD%95%E8%AE%A9%E8%A7%82%E4%BC%97%E8%87%AA%E5%8F%91%E7%AB%99%E9%98%9F",
-    "heat": ""
-   },
-   {
-    "t": "2026高百总决赛",
-    "url": "https://search.bilibili.com/all?keyword=2026%E9%AB%98%E7%99%BE%E6%80%BB%E5%86%B3%E8%B5%9B",
-    "heat": ""
-   },
-   {
-    "t": "秦牧陷神舟空间禁制",
-    "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7%E9%99%B7%E7%A5%9E%E8%88%9F%E7%A9%BA%E9%97%B4%E7%A6%81%E5%88%B6",
-    "heat": ""
-   },
-   {
-    "t": "伊拉克UP主为贵州装路灯",
-    "url": "https://search.bilibili.com/all?keyword=%E4%BC%8A%E6%8B%89%E5%85%8BUP%E4%B8%BB%E4%B8%BA%E8%B4%B5%E5%B7%9E%E8%A3%85%E8%B7%AF%E7%81%AF",
-    "heat": ""
-   },
-   {
-    "t": "凡人新角色白凝道友登场",
-    "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E6%96%B0%E8%A7%92%E8%89%B2%E7%99%BD%E5%87%9D%E9%81%93%E5%8F%8B%E7%99%BB%E5%9C%BA",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "匠心护非遗 文脉续新篇",
-    "url": "https://m.baidu.com/s?word=%E5%8C%A0%E5%BF%83%E6%8A%A4%E9%9D%9E%E9%81%97+%E6%96%87%E8%84%89%E7%BB%AD%E6%96%B0%E7%AF%87&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "一句“你好” 0.000528元",
-    "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%8F%A5%E2%80%9C%E4%BD%A0%E5%A5%BD%E2%80%9D+0.000528%E5%85%83&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "猪肉价格涨了",
-    "url": "https://m.baidu.com/s?word=%E7%8C%AA%E8%82%89%E4%BB%B7%E6%A0%BC%E6%B6%A8%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“数”看中国经济肌体中的市场活力",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%82%8C%E4%BD%93%E4%B8%AD%E7%9A%84%E5%B8%82%E5%9C%BA%E6%B4%BB%E5%8A%9B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "袁记云饺赚的不是饺子钱",
-    "url": "https://m.baidu.com/s?word=%E8%A2%81%E8%AE%B0%E4%BA%91%E9%A5%BA%E8%B5%9A%E7%9A%84%E4%B8%8D%E6%98%AF%E9%A5%BA%E5%AD%90%E9%92%B1&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "旧羽绒服“焕新”走俏",
-    "url": "https://m.baidu.com/s?word=%E6%97%A7%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E7%84%95%E6%96%B0%E2%80%9D%E8%B5%B0%E4%BF%8F&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "女子从领证到结婚400多天减了160斤",
-    "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%BB%8E%E9%A2%86%E8%AF%81%E5%88%B0%E7%BB%93%E5%A9%9A400%E5%A4%9A%E5%A4%A9%E5%87%8F%E4%BA%86160%E6%96%A4&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "50多人摘橘留10元 果园主人拒绝和解",
-    "url": "https://m.baidu.com/s?word=50%E5%A4%9A%E4%BA%BA%E6%91%98%E6%A9%98%E7%95%9910%E5%85%83+%E6%9E%9C%E5%9B%AD%E4%B8%BB%E4%BA%BA%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "新人新婚夜被20个闹钟连环叫醒",
-    "url": "https://m.baidu.com/s?word=%E6%96%B0%E4%BA%BA%E6%96%B0%E5%A9%9A%E5%A4%9C%E8%A2%AB20%E4%B8%AA%E9%97%B9%E9%92%9F%E8%BF%9E%E7%8E%AF%E5%8F%AB%E9%86%92&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "闲置县城房产该卖吗",
-    "url": "https://m.baidu.com/s?word=%E9%97%B2%E7%BD%AE%E5%8E%BF%E5%9F%8E%E6%88%BF%E4%BA%A7%E8%AF%A5%E5%8D%96%E5%90%97&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
