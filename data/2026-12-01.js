@@ -1,7 +1,87 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
  "date": "2026-12-01",
- "updated": "20:16",
+ "updated": "02:31",
  "items": [
+  {
+   "t": "GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
+   "url": "https://www.gcores.com/radios/222858",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-01T23:00:00+08:00",
+   "sum": "本期时间轴制作：天行 欢迎来到《玩家说法 S2》！ 作为最新一季的第 0 期，我们必须要首先聊聊：现下最潮最 IN、同时也身处于风口浪尖的游戏——GTA6。 在它发售的前后，Rockstar和黑客Cyberleek之间的攻防，实在是过于跌宕起伏了。然而眼下这个状态，只是这场旷日持久的 GTA6 与黑客大战的一个收尾。双方的较量，早在这个游戏还没有正式官宣之前，就锣鼓喧天地开场了.....",
+   "img": "data/img/2026-12-01_00.jpg",
+   "comment": ""
+  },
+  {
+   "t": "室内环境富含微塑料和纳米塑料",
+   "url": "https://www.solidot.org/story?sid=86045",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-01T22:45:44+08:00",
+   "sum": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所检测到的塑料总质量的 80%。分析显示，平均每天每平方米灰尘中会沉降 35 微克的微塑料颗粒，部分情况下会超过 500 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "猛禽能猎杀重达 20 公斤的成年狒狒",
+   "url": "https://www.solidot.org/story?sid=86044",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-01T22:17:12+08:00",
+   "sum": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "不止于流量曝光：国产游戏出海，如何在海外直播间被看懂？",
+   "url": "https://www.gcores.com/articles/222965",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-01T21:24:11+08:00",
+   "sum": "作者：柏亚舟 2026年的中国游戏出海，正处于一种微妙的“冰火两重天”之中。 从大盘数据来看，增长依然强劲。2026年上半年，中国自主研发游戏在海外市场的实际销售收入达到123.72亿美元，同比增长30.22%；与此同时，中国客户端游戏国内收入同比增长27.92%，全球PC与主机游戏市场也保持着稳健的扩容态势。 但回到一线发行与市场团队的日常体感里，买量获客的难度却在陡增。根据Newzoo、AppsFlyer与Sensor Tower发布的2026年行业报告，随着AI技术大幅拉低了游戏开发与广告素材的生产门槛，全行业的创意物料正在泛滥——头部游戏广告主每季度产出的创意版本高达2,400至2,6 …（截断，全文见原文）",
+   "img": "data/img/2026-12-01_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Google 宣布扩大短信验证以解锁被封禁的账号",
+   "url": "https://www.solidot.org/story?sid=86043",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-01T21:10:07+08:00",
+   "sum": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "吉时放送 vol.6 ｜ 《影之刃零》联名创作始末",
+   "url": "https://www.gcores.com/radios/222963",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-01T21:00:00+08:00",
+   "sum": "在结束快闪店、核聚变两场繁忙的线下活动后，今天《吉时放送》又迎来了久违的更新！ 这期节目我们邀请到参与过吉考斯众多项目的插画师记明老师，一起聊聊《影之刃零》联名的创作始末，同时还有即将发售的《女神异闻录5皇家版》联名介绍。 当然，我们也在节目中分享了一些冬季御寒的心得感受，欢迎大家收听。 本期依然会有转发抽奖福利，奖品为「吉考斯工业 × 影之刃零」魂主题T恤一件！",
+   "img": "data/img/2026-12-01_05.jpg",
+   "comment": ""
+  },
+  {
+   "t": "中餐进入非遗名单",
+   "url": "https://www.solidot.org/story?sid=86042",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-01T20:51:43+08:00",
+   "sum": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "牛津的 2026 年年度单词是 slopaganda",
+   "url": "https://www.solidot.org/story?sid=86041",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-01T20:49:07+08:00",
+   "sum": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
   {
    "t": "比亚迪 11 月各品牌销量公布：共售 500,170 辆汽车，海外乘用车及皮卡超 17 万辆",
    "url": "https://www.ithome.com/1/035/308.htm",
@@ -279,7 +359,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
    "cat": "游戏",
    "ts": "2026-12-01T18:00:00+08:00",
    "sum": "由 Windup Games 开发、Knights Peak Interactive 全球发行、Boltray Games 负责中国市场发行的治愈系冒险游戏《Hela：鼠鼠奇旅》，于 12 月 1 日在 Steam 与 Epic Games Store 正式发售。玩家将化身一只灵巧小巧的小鼠，陪在善良而谨慎的女巫身边，守望她世代照料的土地，在助人与微小善举中发现意义、守护身边的世界。完整剧情支持单人独玩、本地分屏与好友并肩同玩，以及跨平台联机最多四人同行。 一段关于善意与陪伴的奇幻旅程 《Hela：鼠鼠奇旅》的故事从一封求助信开始：信寄到女巫小屋，她的微型鼠鼠魔宠们便穿越森林，赶去帮助需要援手 …（截断，全文见原文）",
-   "img": "data/img/2026-12-01_27.webp",
+   "img": "data/img/2026-12-01_35.webp",
    "comment": ""
   },
   {
@@ -319,7 +399,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
    "cat": "游戏",
    "ts": "2026-12-01T17:00:00+08:00",
    "sum": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "img": "data/img/2026-12-01_31.jpg",
+   "img": "data/img/2026-12-01_39.jpg",
    "comment": ""
   },
   {
@@ -359,7 +439,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
    "cat": "商业",
    "ts": "2026-12-01T15:11:26+08:00",
    "sum": "短短幾年內，Nvidia這家晶片製造商已發展成為全球最重要的科技公司之一。 BBC 對其驚人的崛起歷程進行了深入剖析。",
-   "img": "data/img/2026-12-01_35.png",
+   "img": "data/img/2026-12-01_43.png",
    "comment": ""
   },
   {
@@ -369,7 +449,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
    "cat": "世界",
    "ts": "2026-12-01T14:55:12+08:00",
    "sum": "印尼松巴島上的許多居民由於古老的信仰體係而遭受可怕的虐待，這種信仰體系意味著有些人被當作富人的財產。",
-   "img": "data/img/2026-12-01_36.jpg",
+   "img": "data/img/2026-12-01_44.jpg",
    "comment": ""
   },
   {
@@ -401,164 +481,56 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-01"]={
    "sum": "西班牙研究人员分析了 TikTok 上的西班牙语反疫苗阴谋论。将疫苗视为生物武器、声称精英阶层企图借此控制人口，或是宣扬制药行业为牟取暴利而隐瞒真相——这些都是研究团队在分析 TikTok 反疫苗视频时发现的典型阴谋论。研究人员指出，分析西方富裕社会中的反疫苗现象，不仅有助于剖析社会极化与反科学话语，还能帮助理解诸如“地平说”等奇特的社会思潮。与政治或经济等允许存在多元观点的议题不同，科学以实证为依据；WHO 的数据表明，过去 50 年间疫苗已挽救了超过 1.46 亿名儿童的生命。“质疑疫苗并非简单的个人观点问题，而是表明社会在意识形态上出现了结构性失序，人们甚至愿意为了轻信荒诞不经的理论而拿 …（截断，全文见原文）",
    "img": "",
    "comment": ""
+  },
+  {
+   "t": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
+   "url": "https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-01T12:36:35+08:00",
+   "sum": "榨取机器人的剩余价值。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+   "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-01T12:05:05+08:00",
+   "sum": "好的系统基建，本来就该让开发者忘记基建的存在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "西班牙右翼上台對歐洲意味著什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-01T11:36:16+08:00",
+   "sum": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
+   "img": "data/img/2026-12-01_50.jpg",
+   "comment": ""
+  },
+  {
+   "t": "突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时",
+   "url": "https://www.ifanr.com/1696846?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-01T11:22:39+08:00",
+   "sum": "密码学不存在了？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
+   "url": "https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-01T11:10:14+08:00",
+   "sum": "具身智能最终还是要落在应用端，那就需要开发者。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "转转就5090显卡回收道歉",
-    "url": "https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89",
-    "heat": "125万"
-   },
-   {
-    "t": "金正恩首次对中国国事访问",
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE",
-    "heat": "88万"
-   },
-   {
-    "t": "探访海南热带雨林国家公园",
-    "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
-    "heat": "71万"
-   },
-   {
-    "t": "骆驼祥子 翻拍",
-    "url": "https://s.weibo.com/weibo?q=%E9%AA%86%E9%A9%BC%E7%A5%A5%E5%AD%90%20%E7%BF%BB%E6%8B%8D",
-    "heat": "39万"
-   },
-   {
-    "t": "金正恩访华欢迎仪式",
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F",
-    "heat": "38万"
-   },
-   {
-    "t": "腾讯被曝砍亏损业务买芯片",
-    "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E8%A2%AB%E6%9B%9D%E7%A0%8D%E4%BA%8F%E6%8D%9F%E4%B8%9A%E5%8A%A1%E4%B9%B0%E8%8A%AF%E7%89%87",
-    "heat": "33万"
-   },
-   {
-    "t": "叶寒冰受贿2.43亿余元",
-    "url": "https://s.weibo.com/weibo?q=%E5%8F%B6%E5%AF%92%E5%86%B0%E5%8F%97%E8%B4%BF2.43%E4%BA%BF%E4%BD%99%E5%85%83",
-    "heat": "29万"
-   },
-   {
-    "t": "白鹿朝玉阶定妆现场清唱最美的太阳",
-    "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E6%9C%9D%E7%8E%89%E9%98%B6%E5%AE%9A%E5%A6%86%E7%8E%B0%E5%9C%BA%E6%B8%85%E5%94%B1%E6%9C%80%E7%BE%8E%E7%9A%84%E5%A4%AA%E9%98%B3",
-    "heat": "28万"
-   },
-   {
-    "t": "王楚钦对孙颖莎说压力不用那么大",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AF%B9%E5%AD%99%E9%A2%96%E8%8E%8E%E8%AF%B4%E5%8E%8B%E5%8A%9B%E4%B8%8D%E7%94%A8%E9%82%A3%E4%B9%88%E5%A4%A7",
-    "heat": "28万"
-   },
-   {
-    "t": "星光大赏第一排预测",
-    "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%AC%AC%E4%B8%80%E6%8E%92%E9%A2%84%E6%B5%8B",
-    "heat": "28万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "习近平为金正恩举行欢迎仪式",
-    "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BE%E8%A1%8C%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F",
-    "heat": ""
-   },
-   {
-    "t": "金正恩首次对中国进行国事访问",
-    "url": "https://search.bilibili.com/all?keyword=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E8%BF%9B%E8%A1%8C%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE",
-    "heat": ""
-   },
-   {
-    "t": "中餐申遗成功",
-    "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
-    "heat": ""
-   },
-   {
-    "t": "韩国考生为何能大规模AI作弊",
-    "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A",
-    "heat": ""
-   },
-   {
-    "t": "AI短剧走红为什么仍在亏本",
-    "url": "https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC",
-    "heat": ""
-   },
-   {
-    "t": "如果GTA6是武侠游戏",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9CGTA6%E6%98%AF%E6%AD%A6%E4%BE%A0%E6%B8%B8%E6%88%8F",
-    "heat": ""
-   },
-   {
-    "t": "隐身无人机首次公开亮相航展",
-    "url": "https://search.bilibili.com/all?keyword=%E9%9A%90%E8%BA%AB%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E4%BA%AE%E7%9B%B8%E8%88%AA%E5%B1%95",
-    "heat": ""
-   },
-   {
-    "t": "RSG夺得烽火世界杯总冠军",
-    "url": "https://search.bilibili.com/all?keyword=RSG%E5%A4%BA%E5%BE%97%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF%E6%80%BB%E5%86%A0%E5%86%9B",
-    "heat": ""
-   },
-   {
-    "t": "跟着人生一串吃徐州白串",
-    "url": "https://search.bilibili.com/all?keyword=%E8%B7%9F%E7%9D%80%E4%BA%BA%E7%94%9F%E4%B8%80%E4%B8%B2%E5%90%83%E5%BE%90%E5%B7%9E%E7%99%BD%E4%B8%B2",
-    "heat": ""
-   },
-   {
-    "t": "Mongolz vs NAVI 新加坡Major",
-    "url": "https://search.bilibili.com/all?keyword=Mongolz%20vs%20NAVI%20%E6%96%B0%E5%8A%A0%E5%9D%A1Major",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "纪念朱德同志诞辰140周年座谈会",
-    "url": "https://m.baidu.com/s?word=%E7%BA%AA%E5%BF%B5%E6%9C%B1%E5%BE%B7%E5%90%8C%E5%BF%97%E8%AF%9E%E8%BE%B0140%E5%91%A8%E5%B9%B4%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "习近平举行仪式欢迎金正恩",
-    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BE%E8%A1%8C%E4%BB%AA%E5%BC%8F%E6%AC%A2%E8%BF%8E%E9%87%91%E6%AD%A3%E6%81%A9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "金正恩车队驶过长安街",
-    "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E8%BD%A6%E9%98%9F%E9%A9%B6%E8%BF%87%E9%95%BF%E5%AE%89%E8%A1%97&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "前三季度增速4.6%怎么看",
-    "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "金正恩抵达人民大会堂",
-    "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E4%BA%BA%E6%B0%91%E5%A4%A7%E4%BC%9A%E5%A0%82&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "金正恩首次对中国国事访问",
-    "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "12月的31℃不是“热闹”是信号",
-    "url": "https://m.baidu.com/s?word=12%E6%9C%88%E7%9A%8431%E2%84%83%E4%B8%8D%E6%98%AF%E2%80%9C%E7%83%AD%E9%97%B9%E2%80%9D%E6%98%AF%E4%BF%A1%E5%8F%B7&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "受贿2.43亿余元 叶寒冰一审被判死缓",
-    "url": "https://m.baidu.com/s?word=%E5%8F%97%E8%B4%BF2.43%E4%BA%BF%E4%BD%99%E5%85%83+%E5%8F%B6%E5%AF%92%E5%86%B0%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "医生：艾滋病人可接近正常人寿命",
-    "url": "https://m.baidu.com/s?word=%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%89%BE%E6%BB%8B%E7%97%85%E4%BA%BA%E5%8F%AF%E6%8E%A5%E8%BF%91%E6%AD%A3%E5%B8%B8%E4%BA%BA%E5%AF%BF%E5%91%BD&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "董明珠呼吁“灭害虫” 谁在颤抖",
-    "url": "https://m.baidu.com/s?word=%E8%91%A3%E6%98%8E%E7%8F%A0%E5%91%BC%E5%90%81%E2%80%9C%E7%81%AD%E5%AE%B3%E8%99%AB%E2%80%9D+%E8%B0%81%E5%9C%A8%E9%A2%A4%E6%8A%96&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
