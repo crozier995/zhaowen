@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-03"]={
  "date": "2026-12-03",
- "updated": "19:40",
+ "updated": "12:44",
  "items": [
   {
    "t": "叙利亚证实海军司令在沙特执行联合训练项目时身亡",
