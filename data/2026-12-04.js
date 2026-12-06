@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-04"]={
  "date": "2026-12-04",
- "updated": "12:44",
+ "updated": "12:18",
  "items": [
   {
    "t": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
