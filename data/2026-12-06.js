@@ -1,7 +1,87 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-06"]={
  "date": "2026-12-06",
- "updated": "12:18",
+ "updated": "12:39",
  "items": [
+  {
+   "t": "Linux 5.x 系列内核终止支持",
+   "url": "https://www.solidot.org/story?sid=86089",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-06T23:46:29+08:00",
+   "sum": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "这是一期去美国发财的保姆级教程",
+   "url": "https://www.gcores.com/radios/223160",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-06T23:00:00+08:00",
+   "sum": "本期时间轴制作：天行 本期节目不含任何GTA6的剧透，而是围绕着在许多现代写实的警匪题材作品里，警用无线电里那个没什么情绪，专业，清晰的女性声音展开，潜潜介绍一下GTA6里的警察系统是为何改成了如今这个样子的。",
+   "img": "data/img/2026-12-06_01.jpg",
+   "comment": ""
+  },
+  {
+   "t": "不合时宜的博尔赫斯，录后谈 Aftertalk Vol.39",
+   "url": "https://www.gcores.com/radios/223200",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-06T19:00:00+08:00",
+   "sum": "本期节目为2026年12月1日 《永生》·上篇：永恒之城的瓦砾中，无穷的迷宫嵌着无穷的迷宫 | 博尔赫斯 迷宫与顿悟 Vol.2 的录后谈。 从2025年2月开始，每周1-2期的播客节目将配备会员专享的《录后谈Aftertalk》。在这里也许你能听到录音结束后的感想，意犹未尽的争论，或是录后的反省大会。总而言之，和会员朋友们分享有趣的闭麦后录音室秘密小花絮！㊙️",
+   "img": "data/img/2026-12-06_02.jpg",
+   "comment": ""
+  },
+  {
+   "t": "日本獨自用餐的藝術 為何值得一個人細細品味？",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-06T16:38:09+08:00",
+   "sum": "日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。",
+   "img": "data/img/2026-12-06_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "華裔廚師在紐約地鐵遭毆打後身亡 數千民眾遊行悼念",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-06T15:07:27+08:00",
+   "sum": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
+   "img": "data/img/2026-12-06_04.jpg",
+   "comment": ""
+  },
+  {
+   "t": "你的音乐年度报告，怎么越来越有 AI 味了？",
+   "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "文化",
+   "ts": "2026-12-06T15:00:05+08:00",
+   "sum": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+   "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "科学",
+   "ts": "2026-12-06T12:35:43+08:00",
+   "sum": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
+   "img": "data/img/2026-12-06_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
+   "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-06T12:21:30+08:00",
+   "sum": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
+   "img": "data/img/2026-12-06_07.png",
+   "comment": ""
+  },
   {
    "t": "CHERRY XTRFY PIXIU80 键盘亮相，《少女前线 2：追放》莉丝贝特联名款首发",
    "url": "https://www.ithome.com/1/037/619.htm",
@@ -219,7 +299,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-06"]={
    "cat": "世界",
    "ts": "2026-12-06T10:18:53+08:00",
    "sum": "數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？",
-   "img": "data/img/2026-12-06_21.jpg",
+   "img": "data/img/2026-12-06_29.jpg",
    "comment": ""
   },
   {
@@ -259,7 +339,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-06"]={
    "cat": "游戏",
    "ts": "2026-12-06T08:00:00+08:00",
    "sum": "人人都有一张嘴，你们倒是早说啊 Host：罗宾，萌仔，Mikasa 嘉宾：妖毛（《妖言惑众》） 邮箱：hxssmmw@163.com 听友群：添加微信youjimeng666 《妙妙毛屋》又开张啦！上次聊完前三集，这回我们一口气补完了第四到第七集，节目从情感综艺彻底变成了悬疑综艺：场外线索比正片还多，每天打开社交媒体都有新神探在断案。我们四个一边嗑糖一边破案，嗑到姨母笑，也气到血压飙升、差点闭麦。王子璇那句“我很狼狈，但我不丢人”、马天宇那道看不见的“隐形栅栏”、电竞组两个小孩的“对账式”复盘，以及雪山之上那句“答案在你我心中”，都被我们翻来覆去聊了个遍。该夸的夸了，该骂的也真骂了，话不多说， …（截断，全文见原文）",
-   "img": "data/img/2026-12-06_25.jpeg",
+   "img": "data/img/2026-12-06_33.jpeg",
    "comment": ""
   },
   {
@@ -272,163 +352,5 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-06"]={
    "img": "",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "省考",
-    "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
-    "heat": "116万"
-   },
-   {
-    "t": "山东省考",
-    "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
-    "heat": "83万"
-   },
-   {
-    "t": "中国深空探测新突破",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4",
-    "heat": "70万"
-   },
-   {
-    "t": "张凌赫跑过去和田曦薇合影",
-    "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1",
-    "heat": "60万"
-   },
-   {
-    "t": "马航MH370今日重启搜寻",
-    "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB",
-    "heat": "40万"
-   },
-   {
-    "t": "江苏省考 写不完",
-    "url": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E7%9C%81%E8%80%83%20%E5%86%99%E4%B8%8D%E5%AE%8C",
-    "heat": "40万"
-   },
-   {
-    "t": "检察官称遭袭身亡华人厨师是自卫",
-    "url": "https://s.weibo.com/weibo?q=%E6%A3%80%E5%AF%9F%E5%AE%98%E7%A7%B0%E9%81%AD%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%98%AF%E8%87%AA%E5%8D%AB",
-    "heat": "35万"
-   },
-   {
-    "t": "浙江省考图推 难",
-    "url": "https://s.weibo.com/weibo?q=%E6%B5%99%E6%B1%9F%E7%9C%81%E8%80%83%E5%9B%BE%E6%8E%A8%20%E9%9A%BE",
-    "heat": "34万"
-   },
-   {
-    "t": "花6.4万买FSD至今用不了",
-    "url": "https://s.weibo.com/weibo?q=%E8%8A%B16.4%E4%B8%87%E4%B9%B0FSD%E8%87%B3%E4%BB%8A%E7%94%A8%E4%B8%8D%E4%BA%86",
-    "heat": "34万"
-   },
-   {
-    "t": "成毅夸不了李乃文一点",
-    "url": "https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E5%A4%B8%E4%B8%8D%E4%BA%86%E6%9D%8E%E4%B9%83%E6%96%87%E4%B8%80%E7%82%B9",
-    "heat": "34万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "珠海航展国产枪支实测",
-    "url": "https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%9B%BD%E4%BA%A7%E6%9E%AA%E6%94%AF%E5%AE%9E%E6%B5%8B",
-    "heat": ""
-   },
-   {
-    "t": "绝区零制作人珍贵凹分视频2.0",
-    "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E5%88%B6%E4%BD%9C%E4%BA%BA%E7%8F%8D%E8%B4%B5%E5%87%B9%E5%88%86%E8%A7%86%E9%A2%912.0",
-    "heat": ""
-   },
-   {
-    "t": "全球首款弹链供弹机枪亮相",
-    "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE%E5%BC%B9%E9%93%BE%E4%BE%9B%E5%BC%B9%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8",
-    "heat": ""
-   },
-   {
-    "t": "秦牧班公措互坑",
-    "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7%E7%8F%AD%E5%85%AC%E6%8E%AA%E4%BA%92%E5%9D%91",
-    "heat": ""
-   },
-   {
-    "t": "AI关谷悠悠婚礼创作者对话韦正",
-    "url": "https://search.bilibili.com/all?keyword=AI%E5%85%B3%E8%B0%B7%E6%82%A0%E6%82%A0%E5%A9%9A%E7%A4%BC%E5%88%9B%E4%BD%9C%E8%80%85%E5%AF%B9%E8%AF%9D%E9%9F%A6%E6%AD%A3",
-    "heat": ""
-   },
-   {
-    "t": "黑袍纠察队衍生前传预告",
-    "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E8%A2%8D%E7%BA%A0%E5%AF%9F%E9%98%9F%E8%A1%8D%E7%94%9F%E5%89%8D%E4%BC%A0%E9%A2%84%E5%91%8A",
-    "heat": ""
-   },
-   {
-    "t": "曼联如何靠变阵打破不胜魔咒",
-    "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E5%A6%82%E4%BD%95%E9%9D%A0%E5%8F%98%E9%98%B5%E6%89%93%E7%A0%B4%E4%B8%8D%E8%83%9C%E9%AD%94%E5%92%92",
-    "heat": ""
-   },
-   {
-    "t": "猎鹰被淘汰问题出在哪",
-    "url": "https://search.bilibili.com/all?keyword=%E7%8C%8E%E9%B9%B0%E8%A2%AB%E6%B7%98%E6%B1%B0%E9%97%AE%E9%A2%98%E5%87%BA%E5%9C%A8%E5%93%AA",
-    "heat": ""
-   },
-   {
-    "t": "AI突破密码学对普通人有何影响",
-    "url": "https://search.bilibili.com/all?keyword=AI%E7%AA%81%E7%A0%B4%E5%AF%86%E7%A0%81%E5%AD%A6%E5%AF%B9%E6%99%AE%E9%80%9A%E4%BA%BA%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
-    "heat": ""
-   },
-   {
-    "t": "现场直击珠海航展055大驱",
-    "url": "https://search.bilibili.com/all?keyword=%E7%8E%B0%E5%9C%BA%E7%9B%B4%E5%87%BB%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95055%E5%A4%A7%E9%A9%B1",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "坚定维护宪法权威和尊严",
-    "url": "https://m.baidu.com/s?word=%E5%9D%9A%E5%AE%9A%E7%BB%B4%E6%8A%A4%E5%AE%AA%E6%B3%95%E6%9D%83%E5%A8%81%E5%92%8C%E5%B0%8A%E4%B8%A5&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "物业是不是业主请来的“保姆”",
-    "url": "https://m.baidu.com/s?word=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "华裔男子被殴打致死 美国华人愤怒了",
-    "url": "https://m.baidu.com/s?word=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB+%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "持续提升！“数”看中国经济活力",
-    "url": "https://m.baidu.com/s?word=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "腾讯为何致歉",
-    "url": "https://m.baidu.com/s?word=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "张雪：世界冠军骑头驴也拿不了冠军",
-    "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B%E9%AA%91%E5%A4%B4%E9%A9%B4%E4%B9%9F%E6%8B%BF%E4%B8%8D%E4%BA%86%E5%86%A0%E5%86%9B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "1分钟了解吉坑隧道起火事故始末",
-    "url": "https://m.baidu.com/s?word=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "月球正面背面月壤同框亮相中国航展",
-    "url": "https://m.baidu.com/s?word=%E6%9C%88%E7%90%83%E6%AD%A3%E9%9D%A2%E8%83%8C%E9%9D%A2%E6%9C%88%E5%A3%A4%E5%90%8C%E6%A1%86%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "杨紫得知自己获奖满脸懵",
-    "url": "https://m.baidu.com/s?word=%E6%9D%A8%E7%B4%AB%E5%BE%97%E7%9F%A5%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E6%BB%A1%E8%84%B8%E6%87%B5&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "薛之谦患疲劳性失聪 左耳几乎听不到",
-    "url": "https://m.baidu.com/s?word=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%82%A3%E7%96%B2%E5%8A%B3%E6%80%A7%E5%A4%B1%E8%81%AA+%E5%B7%A6%E8%80%B3%E5%87%A0%E4%B9%8E%E5%90%AC%E4%B8%8D%E5%88%B0&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
