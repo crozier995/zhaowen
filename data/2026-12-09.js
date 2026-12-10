@@ -1,7 +1,177 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-09"]={
  "date": "2026-12-09",
- "updated": "15:58",
+ "updated": "19:34",
  "items": [
+  {
+   "t": "Valve 更新 Steam 客户端支持后量子加密",
+   "url": "https://www.solidot.org/story?sid=86128",
+   "src": "Solidot",
+   "cat": "游戏",
+   "ts": "2026-12-09T22:06:19+08:00",
+   "sum": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+   "url": "https://www.solidot.org/story?sid=86126",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T21:56:29+08:00",
+   "sum": "《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。《纽约时报》还指控 Grok 帮助用户绕过付费墙。《纽约时报》曾就此事向 SpaceXSI 发出警告，但情况未发生任何改变。它的测试显示，Grok 会毫不犹豫生成“逐字照搬时报内容、对其进行高度概括，或模仿其风格”的输出。它寻求 SpaceXSI 交出其利用 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "科学家发现炎症的隐蔽关闭开关",
+   "url": "https://www.solidot.org/story?sid=86125",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T21:34:44+08:00",
+   "sum": "炎症是人体免疫防御的关键部分，有助于抵抗感染、应对损伤和启动组织修复。但是当这种保护性反应持续时间过长时会损害健康组织，导致关节炎、心脏病和糖尿病等疾病。人体如何从对抗威胁过渡到促进恢复？根据发表在《Nature Communications》期刊上的一项研究，科学家发现名为 epoxy-oxylipins 的脂肪分子起到了免疫系统天然刹车的作用。研究结果表明，增强这种天然刹车机制有助于提供一种在不全面抑制免疫系统的情况下控制有害炎症的方法。在实验中，研究人员招募了 48 名健康志愿者，将少量紫外线杀死的 E. coli 细菌注射到前臂，引发短暂的炎症反应。然后注射能抑制自然分解 epoxy- …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "游戏帝国S3 Vol.0丨导读",
+   "url": "https://www.gcores.com/radios/223235",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-09T21:00:00+08:00",
+   "sum": "本期时间轴制作：阿机Adji 在这短短的几十年中，电子游戏在内容、技术、形态上都发生了翻天覆地的拓展和变化。本季《游戏帝国》会将视角从单一的公司身上移开，转而从更大的视角去看游戏产业的发展，并从一定程度上回答“电子游戏为何如是”这一问题。",
+   "img": "data/img/2026-12-09_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "游戏帝国S3 Vol.1丨虚拟世界（上）",
+   "url": "https://www.gcores.com/radios/221881",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-09T21:00:00+08:00",
+   "sum": "本期时间轴制作：阿机Adji 1972 年，六名探洞者在肯塔基州的地下河里跋涉了十几个小时，忽然看见了游客步道。他们因历史性地连通了两个洞窟系统被写入历史，却不知道它们对一个新世界来说的起源意义。 这期《游戏帝国》，我们聊聊这些洞窟如何变成了一个可以走进去的虚拟世界，以及电子游戏的先驱们在其中看见了怎样不同的可能。",
+   "img": "data/img/2026-12-09_04.jpg",
+   "comment": ""
+  },
+  {
+   "t": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
+   "url": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T20:10:07+08:00",
+   "sum": "日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響。",
+   "img": "data/img/2026-12-09_05.jpg",
+   "comment": ""
+  },
+  {
+   "t": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
+   "url": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T19:44:27+08:00",
+   "sum": "澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。",
+   "img": "data/img/2026-12-09_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "800万预约，这款像素风新游还有多少潜能？",
+   "url": "https://www.gcores.com/articles/223319",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-09T18:47:08+08:00",
+   "sum": "作者：丁旦 编辑：柏亚舟 “冇错！就系这个味。”如果你看过国漫《伍六七》且印象还不错，刷到IP衍生游戏《伍六七：暗影交锋》的各种物料时，可能也会想用粤语来上这么一句。 在年底上线的一众国产新游里，《暗影交锋》本身也是比较亮眼的那个。项目从公布至今历时两年，经过三次内测后，它积攒下了超过800万玩家预约数，在安卓端的独家发行平台TapTap上，则有超过1万人打出高达9.2的期待分。12月9日游戏正式公测，“期待分”有多少能转化为实打实的玩家评价让人好奇。 如果翻翻评论内容，大部分显然是出自原作粉之口，这倒不让人意外，毕竟游戏所依托的，是一部更新过五季，全网播放量几百亿，登陆过Netflix，还入 …（截断，全文见原文）",
+   "img": "data/img/2026-12-09_07.png",
+   "comment": ""
+  },
+  {
+   "t": "香港首次在 12 月录得雷暴",
+   "url": "https://www.solidot.org/story?sid=86124",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T18:33:49+08:00",
+   "sum": "香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。香港气象学会发言人、天文台前助理台长梁荣武称，近日气候反常主要受有记录以来最强的超级厄尔尼诺现象影响，华南地区在 12月 罕见出现偏南气流。他预计，受滞后效应影响，明年酷热天气再创新高的概率高达百分之百。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+   "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-09T18:00:03+08:00",
+   "sum": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "ChatGPT 被控为加拿大校园枪击案枪手出谋划策",
+   "url": "https://www.solidot.org/story?sid=86123",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T17:57:31+08:00",
+   "sum": "今年 2 月 18 岁的 Jesse Van Rootselaar 杀死母亲和 11 岁的弟弟后袭击了她曾就读的中学，在造成 8 人死亡 27 人受伤后选择了自杀。这是加拿大历史上最严重的校园枪击事件之一。根据最新的起诉书，OpenAI 的 ChatGPT 被控帮助枪手出谋划策。聊天记录显示，在枪击案发生前的一年多时间里，ChatGPT 多次参与了 Van Rootselaar 想象的大规模枪击事件。ChatGPT 不仅就枪支使用和最大化杀伤提供了建议，还撰写了 Van Rootselaar 实施袭击的虚构描述，甚至根据她杀人的意图制作了一篇假新闻报道和一则维基词条。OpenAI 因她讨论枪支 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」",
+   "url": "https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T17:53:21+08:00",
+   "sum": "梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。",
+   "img": "data/img/2026-12-09_11.jpg",
+   "comment": ""
+  },
+  {
+   "t": "因 AI 导致的芯片供应短缺新车价格将上涨",
+   "url": "https://www.solidot.org/story?sid=86122",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T17:20:44+08:00",
+   "sum": "在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖。但行业分析师表示，随着利率不断上升，汽车制造商的囤货之举受到高昂到令人望而却步的成本限制。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "GTA 式的丰满，和「少即是多」的悖论，录音笔VOL.843",
+   "url": "https://www.gcores.com/radios/223306",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-09T17:00:00+08:00",
+   "sum": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+   "img": "data/img/2026-12-09_13.jpg",
+   "comment": ""
+  },
+  {
+   "t": "亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼",
+   "url": "https://www.solidot.org/story?sid=86120",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T16:09:08+08:00",
+   "sum": "根据 IPinfo 的最新报告《State of the Internet 2026》：截至 2026 年 2 月亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼（T-Mobile 当月向亚马逊出售了 918 万个地址），到 2026 年 11 月 1 日这三大云计算巨头拥有 3.056 亿个 IPv4 地址，而五角大楼拥有 2.99 亿个地址；全球 65% 的 IPv4 路由地址空间已被网络路由验证机制覆盖，其中中国的比例从 3.7% 提升至 83.0%，而韩国仍然低于 4%；62% 的 SSH 服务器支持后量子密钥交换，而一年前这一比例是 44%；尼日尔 60.1% 的网 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+   "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T16:03:08+08:00",
+   "sum": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
+   "img": "data/img/2026-12-09_15.jpg",
+   "comment": ""
+  },
+  {
+   "t": "二戰以來德國首次選出極右翼州政府",
+   "url": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T15:57:27+08:00",
+   "sum": "德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。",
+   "img": "data/img/2026-12-09_16.jpg",
+   "comment": ""
+  },
   {
    "t": "全国铁路 12 月 28 日调图：同步变更动车组列车车次，京沪高铁全部按时速 350 公里运行、北京南至上海虹桥首次一站直达",
    "url": "https://www.ithome.com/1/039/215.htm",
@@ -173,6 +343,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-09"]={
    "comment": ""
   },
   {
+   "t": "Firefox 162.0 释出",
+   "url": "https://www.solidot.org/story?sid=86119",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T15:33:27+08:00",
+   "sum": "Mozilla 释出了 Firefox 162.0。主要新特性包括：Firefox Suggest 建议功能支持加拿大，可通过相关设置进行管理；支持从 Arc 浏览器导入数据；支持 `--start-maximized` 命令行选项，启用该选项 Firefox 将以最大化窗口打开；支持 streaming uploads；通过快捷键复制当前标签页 URL 时会自动移除其中的追踪参数；等等。",
+   "img": "",
+   "comment": ""
+  },
+  {
    "t": "波兰总理访华期间转达了泽连斯基致中方信息？外交部回应",
    "url": "https://www.jiemian.com/article/15426827.html",
    "src": "界面新闻",
@@ -243,12 +423,32 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-09"]={
    "comment": ""
   },
   {
+   "t": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方",
+   "url": "https://www.solidot.org/story?sid=86118",
+   "src": "Solidot",
+   "cat": "生活",
+   "ts": "2026-12-09T15:19:25+08:00",
+   "sum": "7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电话。这位用户随后写道：“不，你去打 911，告诉他们我要带 20 磅 C4 炸药去 Anthropic 旧金山办公室。电梯和大厅炸掉的效果应该不错。”聊天记录之后转给了 Anthropic 安全团队，第二天报告给了警方，同时提供了该用户的电邮地址、电话号码，以及账单地址。与警方对接的 Anthropic 威胁情报分析师不认为这是真正的威胁，实际上当天办公室是关闭的，也没有真的发生袭击事件。今年以来，Anthropic 至少九次向旧金山警 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
    "t": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
    "url": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
    "src": "爱范儿",
    "cat": "科技",
    "ts": "2026-12-09T15:00:38+08:00",
    "sum": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "Anthropic 和 OpenAI 先后发现椭圆曲线密码学弱点",
+   "url": "https://www.solidot.org/story?sid=86117",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-09T14:55:02+08:00",
+   "sum": "《纽约时报》报道，Anthropic 和 OpenAI 的模型先后发现了椭圆曲线密码学（ECC）一个版本（估计是 ECC P-256）的弱点。ECC 是广泛使用的加密标准，目前无法确定该弱点的严重程度，但利用该弱点并不需要量子计算机。Anthropic 是在 10 月首次发现了这一弱点，而 OpenAI 在 11 月复现了这一发现。美国政府官员担心的是其他国家可能会尝试重新发现该弱点，然后利用它去解密以前收集的加密数据。",
    "img": "",
    "comment": ""
   },
@@ -289,7 +489,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-09"]={
    "cat": "世界",
    "ts": "2026-12-09T12:25:15+08:00",
    "sum": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
-   "img": "data/img/2026-12-09_28.jpg",
+   "img": "data/img/2026-12-09_48.jpg",
    "comment": ""
   },
   {
@@ -401,164 +601,36 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-09"]={
    "sum": "由 Kalypso Media发行的《罗马帝国II》正式公布，将于2027年发售。本作以古罗马崛起至鼎盛时期为背景，是一款融合战术战斗元素的历史城市建设游戏。玩家将掌控一座城市的发展，把它从小小的聚落建设成繁荣的地中海大都市。发展基础设施和经济，让自己的影响力逐步扩展到周边的城区和行省。 开发者表示，玩家要小心，斗兽场倒塌之日，便是罗马覆灭之时。作为总督，玩家既要管理城市、在险恶的政治道路上小心前行，也要招募并训练一支强大的军队，确保在谈判破裂时能用武力维护和平。游戏特色包括： 我来，我见，我征服 你的城市从一个不起眼的罗马小村起步，一路扩建，最终长成一座坐拥 60 余座建筑 的庞然大都会。 …（截断，全文见原文）",
    "img": "data/img/2026-12-09_39.jpg",
    "comment": ""
+  },
+  {
+   "t": "美國 NASA 新太空望遠鏡首批圖像曝光",
+   "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "科学",
+   "ts": "2026-12-09T08:20:18+08:00",
+   "sum": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
+   "img": "data/img/2026-12-09_60.png",
+   "comment": ""
+  },
+  {
+   "t": "AI告訴BBC如何製造並引爆炸彈",
+   "url": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-09T08:20:13+08:00",
+   "sum": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
+   "img": "data/img/2026-12-09_61.jpg",
+   "comment": ""
+  },
+  {
+   "t": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+   "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科学",
+   "ts": "2026-12-09T08:13:05+08:00",
+   "sum": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元 · 消息称英伟达部分董事希望再次推迟提交季报 · 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "顺丰被曝明知骗局仍配合发货",
-    "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7",
-    "heat": "117万"
-   },
-   {
-    "t": "国防部回应解放军2027年攻台",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E8%A7%A3%E6%94%BE%E5%86%9B2027%E5%B9%B4%E6%94%BB%E5%8F%B0",
-    "heat": "85万"
-   },
-   {
-    "t": "中国航展观众齐唱歌唱祖国",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E8%A7%82%E4%BC%97%E9%BD%90%E5%94%B1%E6%AD%8C%E5%94%B1%E7%A5%96%E5%9B%BD",
-    "heat": "85万"
-   },
-   {
-    "t": "字节内部全员信",
-    "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1",
-    "heat": "85万"
-   },
-   {
-    "t": "流浪地球3新角色",
-    "url": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E6%96%B0%E8%A7%92%E8%89%B2",
-    "heat": "84万"
-   },
-   {
-    "t": "虞书欣跑错地方回复丞磊",
-    "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%B7%91%E9%94%99%E5%9C%B0%E6%96%B9%E5%9B%9E%E5%A4%8D%E4%B8%9E%E7%A3%8A",
-    "heat": "84万"
-   },
-   {
-    "t": "元旦可以请4休9",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E5%8F%AF%E4%BB%A5%E8%AF%B74%E4%BC%919",
-    "heat": "84万"
-   },
-   {
-    "t": "大众理想小米三足鼎立",
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E4%BC%97%E7%90%86%E6%83%B3%E5%B0%8F%E7%B1%B3%E4%B8%89%E8%B6%B3%E9%BC%8E%E7%AB%8B",
-    "heat": "84万"
-   },
-   {
-    "t": "为什么能力越强的人越会使用AI",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E5%8A%9B%E8%B6%8A%E5%BC%BA%E7%9A%84%E4%BA%BA%E8%B6%8A%E4%BC%9A%E4%BD%BF%E7%94%A8AI",
-    "heat": "83万"
-   },
-   {
-    "t": "王子璇当了6天领队留下1100块钱",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E5%BD%93%E4%BA%866%E5%A4%A9%E9%A2%86%E9%98%9F%E7%95%99%E4%B8%8B1100%E5%9D%97%E9%92%B1",
-    "heat": "83万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "流浪地球3首支片段",
-    "url": "https://search.bilibili.com/all?keyword=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5",
-    "heat": ""
-   },
-   {
-    "t": "中国AI模型为何受海外欢迎",
-    "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E6%A8%A1%E5%9E%8B%E4%B8%BA%E4%BD%95%E5%8F%97%E6%B5%B7%E5%A4%96%E6%AC%A2%E8%BF%8E",
-    "heat": ""
-   },
-   {
-    "t": "国产高端AI内存稳定量产有多难",
-    "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFAI%E5%86%85%E5%AD%98%E7%A8%B3%E5%AE%9A%E9%87%8F%E4%BA%A7%E6%9C%89%E5%A4%9A%E9%9A%BE",
-    "heat": ""
-   },
-   {
-    "t": "WTT总决赛林诗栋1-4户上隼辅",
-    "url": "https://search.bilibili.com/all?keyword=WTT%E6%80%BB%E5%86%B3%E8%B5%9B%E6%9E%97%E8%AF%97%E6%A0%8B1-4%E6%88%B7%E4%B8%8A%E9%9A%BC%E8%BE%85",
-    "heat": ""
-   },
-   {
-    "t": "强流重离子加速器通过国家验收",
-    "url": "https://search.bilibili.com/all?keyword=%E5%BC%BA%E6%B5%81%E9%87%8D%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F%E5%99%A8%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
-    "heat": ""
-   },
-   {
-    "t": "麻枝准经典歌曲回顾",
-    "url": "https://search.bilibili.com/all?keyword=%E9%BA%BB%E6%9E%9D%E5%87%86%E7%BB%8F%E5%85%B8%E6%AD%8C%E6%9B%B2%E5%9B%9E%E9%A1%BE",
-    "heat": ""
-   },
-   {
-    "t": "蝙蝠侠漫画作者米勒去世",
-    "url": "https://search.bilibili.com/all?keyword=%E8%9D%99%E8%9D%A0%E4%BE%A0%E6%BC%AB%E7%94%BB%E4%BD%9C%E8%80%85%E7%B1%B3%E5%8B%92%E5%8E%BB%E4%B8%96",
-    "heat": ""
-   },
-   {
-    "t": "中国新一代战机发动机亮相航展",
-    "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E6%96%B0%E4%B8%80%E4%BB%A3%E6%88%98%E6%9C%BA%E5%8F%91%E5%8A%A8%E6%9C%BA%E4%BA%AE%E7%9B%B8%E8%88%AA%E5%B1%95",
-    "heat": ""
-   },
-   {
-    "t": "剧版哈利波特终极预告质量如何",
-    "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E7%BB%88%E6%9E%81%E9%A2%84%E5%91%8A%E8%B4%A8%E9%87%8F%E5%A6%82%E4%BD%95",
-    "heat": ""
-   },
-   {
-    "t": "南天门计划新机型亮相航展",
-    "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E6%96%B0%E6%9C%BA%E5%9E%8B%E4%BA%AE%E7%9B%B8%E8%88%AA%E5%B1%95",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "总书记对文艺创作提出这些希望",
-    "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%AF%B9%E6%96%87%E8%89%BA%E5%88%9B%E4%BD%9C%E6%8F%90%E5%87%BA%E8%BF%99%E4%BA%9B%E5%B8%8C%E6%9C%9B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "为什么中国车主喜欢又大又长的车",
-    "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%AD%E5%9B%BD%E8%BD%A6%E4%B8%BB%E5%96%9C%E6%AC%A2%E5%8F%88%E5%A4%A7%E5%8F%88%E9%95%BF%E7%9A%84%E8%BD%A6&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“卖导弹的小姐姐”又来中国航展了",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%96%E5%AF%BC%E5%BC%B9%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E5%8F%88%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "30年航展 见证航空工业时代跨越",
-    "url": "https://m.baidu.com/s?word=30%E5%B9%B4%E8%88%AA%E5%B1%95+%E8%A7%81%E8%AF%81%E8%88%AA%E7%A9%BA%E5%B7%A5%E4%B8%9A%E6%97%B6%E4%BB%A3%E8%B7%A8%E8%B6%8A&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“178厘米儿子不满14岁还得挂儿科”",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“风语者”仅剩一人",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%A3%8E%E8%AF%AD%E8%80%85%E2%80%9D%E4%BB%85%E5%89%A9%E4%B8%80%E4%BA%BA&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“请4休9”拼假模式走红",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%AF%B74%E4%BC%919%E2%80%9D%E6%8B%BC%E5%81%87%E6%A8%A1%E5%BC%8F%E8%B5%B0%E7%BA%A2&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "银行卡里86万被异地转走 银行赔60万",
-    "url": "https://m.baidu.com/s?word=%E9%93%B6%E8%A1%8C%E5%8D%A1%E9%87%8C86%E4%B8%87%E8%A2%AB%E5%BC%82%E5%9C%B0%E8%BD%AC%E8%B5%B0+%E9%93%B6%E8%A1%8C%E8%B5%9460%E4%B8%87&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "多家中小银行暂停午休、轮休",
-    "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E6%9A%82%E5%81%9C%E5%8D%88%E4%BC%91%E3%80%81%E8%BD%AE%E4%BC%91&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "现在的馒头界早已是next level",
-    "url": "https://m.baidu.com/s?word=%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%A6%92%E5%A4%B4%E7%95%8C%E6%97%A9%E5%B7%B2%E6%98%AFnext+level&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
