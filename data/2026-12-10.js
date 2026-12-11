@@ -1,7 +1,77 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
  "date": "2026-12-10",
- "updated": "19:34",
+ "updated": "20:20",
  "items": [
+  {
+   "t": "很多现代犬源于千年前",
+   "url": "https://www.solidot.org/story?sid=86137",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-10T23:51:59+08:00",
+   "sum": "根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前。这一结论来自对古代犬类基因组的分析，表明一些现代犬种的基础犬种比其正式培育还要早几百年。研究人员对来自西班牙、德国、匈牙利的 51 只古代犬的基因组进行测序，这些犬的年代距今约 5800 年至 127年。他们将这些基因组与其他古代犬基因组以及 331 个现代种的犬只进行比较显示，欧洲犬的遗传背景自约 4000 年前起基本稳定，但在追溯至公元 1200 年以后的 10 只犬中，有 6 只与特定现代犬种或类群的相似度更高。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "BepiColombo 项目的两个探测器成功分离",
+   "url": "https://www.solidot.org/story?sid=86136",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-10T23:28:39+08:00",
+   "sum": "日欧合作水星探测计划 BepiColombo 的日本探测器“澪”（MIO）与 ESA 探测器“MPO”已成功分离。两台探测器此前以组合状态抵达水星，分离后分别在不同轨道飞行。这将是世界首次有两台探测器同时对水星进行环绕观测，最快从明年 4 月开始。分离作业于 10 日上午 7 点 50 分左右实施，由设在德国的欧洲航天运行中心（ESOC）负责，按照预先设定的程序进行。JAXA 确认接收到“澪”发出的信号，ESA 也接收到“MPO”的信号。今后将确认两台探测器的状态以及分离过程是否符合预期。“澪”以椭圆轨道运行，距离水星最近的近水点高度约 590 公里，最远的远水点高度约 11600 公里。在抵 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
+   "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-10T23:09:21+08:00",
+   "sum": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+   "img": "data/img/2026-12-10_02.jpg",
+   "comment": ""
+  },
+  {
+   "t": "中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人",
+   "url": "https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-10T23:02:01+08:00",
+   "sum": "在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。",
+   "img": "data/img/2026-12-10_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
+   "url": "https://www.solidot.org/story?sid=86135",
+   "src": "Solidot",
+   "cat": "商业",
+   "ts": "2026-12-10T22:54:45+08:00",
+   "sum": "在东京举行的日本开源峰会上，Linux 基金会宣布了负责维护面向太空任务的发行版 Space Grade Linux 的同名基金会。Space Grade Linux 采用 MIT 许可证，基于 Yocto 的 Linux 平台，专为太空计算设计。Linux 基金会为各国的太空机构提供了一个中立的共享平台，太空机构在此基础上能开展协作，避免被私有软件锁定。Space Grade Linux 项目目前还没有提供 ISO 镜像，需要对特定​​硬件进行编译。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”",
+   "url": "https://www.ithome.com/1/040/153.htm",
+   "src": "IT之家",
+   "cat": "科学",
+   "ts": "2026-12-10T22:04:55+08:00",
+   "sum": "IT之家 12 月 11 日消息，谷歌 DeepMind 发布全新分子生物学模型 AlphaFold Kinome ，该模型能够预测细胞内激酶如何通过磷酸化修饰开关靶标蛋白，从而协调细胞的各类生命决策，帮助科研人员加深对疾病机制的理解。 该模型基于 AlphaFold 3 构建，联合欧洲生物信息研究所 EMBL-EBI ，已在 AlphaFold 数据库中公开覆盖人类、小鼠、果蝇、线虫、芽殖酵母、裂殖酵母共 6 个物种的 超 1.5 亿条激酶信号预测结果 ，同时同步推出适配谷歌 Antigravity 平台的 AlphaFold Kinome 科学技能。 激酶是细胞内负责附着化学磷酸基团的信号 …（截断，全文见原文）",
+   "img": "data/img/2026-12-10_05.png",
+   "comment": ""
+  },
+  {
+   "t": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+   "url": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-10T21:27:00+08:00",
+   "sum": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
   {
    "t": "北京交通部门指导网约车平台开展车内“异味”治理",
    "url": "https://www.ithome.com/1/040/108.htm",
@@ -269,7 +339,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
    "cat": "世界",
    "ts": "2026-12-10T18:09:52+08:00",
    "sum": "在 #ShowerTok 話題標籤下，網紅們正把原本平凡的淋浴變成繁複的美容儀式。但這些額外步驟和產品，真的對我們的皮膚有益嗎？",
-   "img": "data/img/2026-12-10_26.jpg",
+   "img": "data/img/2026-12-10_33.jpg",
    "comment": ""
   },
   {
@@ -279,7 +349,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
    "cat": "世界",
    "ts": "2026-12-10T17:57:25+08:00",
    "sum": "梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。",
-   "img": "data/img/2026-12-10_27.jpg",
+   "img": "data/img/2026-12-10_34.jpg",
    "comment": ""
   },
   {
@@ -289,7 +359,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
    "cat": "世界",
    "ts": "2026-12-10T17:52:43+08:00",
    "sum": "19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。",
-   "img": "data/img/2026-12-10_28.jpg",
+   "img": "data/img/2026-12-10_35.jpg",
    "comment": ""
   },
   {
@@ -373,7 +443,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
    "comment": ""
   },
   {
-   "t": "Toba 超级火山部分区域有再次喷发潜力",
+   "t": "Toba 超级火山部分区域有再次喷发的可能性",
    "url": "https://www.solidot.org/story?sid=86131",
    "src": "Solidot",
    "cat": "科学",
@@ -401,164 +471,76 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-10"]={
    "sum": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴。官方表示，如果希望就在未知的方向，那就向未知出发。据悉，ROG此次以“逐梦同行者”身份参与，为影片美术组提供拍摄期所需的硬件、AI算力与生产力支持，而非简单的品牌露出。 <内嵌内容，请前往机核查看> 在《流浪地球2》中，ROG 双屏笔记本曾作为道具出镜，用于连接水下根服务器。到第三部则升级为拍摄期的算力支持方。",
    "img": "data/img/2026-12-10_39.jpg",
    "comment": ""
+  },
+  {
+   "t": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+   "url": "https://www.solidot.org/story?sid=86130",
+   "src": "Solidot",
+   "cat": "生活",
+   "ts": "2026-12-10T14:29:36+08:00",
+   "sum": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。这是继今年年初实现 1337 秒长脉冲稳态运行之后，洪荒70的又一次重要突破。这也是全球首次，由一家商业公司研发建造的核聚变装置，成功实现万秒级的等离子体稳态运行...本次成果进一步验证了高温超导托卡马克的运行稳定性，推动超导托卡马克的稳态运行时长进入小时级别。未来的聚变电站需要连续数小时甚至更长 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+   "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-10T14:20:18+08:00",
+   "sum": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "美聯儲升息，特朗普要求降息：這意味著什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-10T13:28:33+08:00",
+   "sum": "美國聯邦儲備局的利率決策影響廣泛，從房屋貸款到汽車貸款都會受到影響。",
+   "img": "data/img/2026-12-10_49.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
+   "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-10T11:04:00+08:00",
+   "sum": "黃仁勳的行為已引發多項針對 Nvidia 業務運作的調查。",
+   "img": "data/img/2026-12-10_50.jpg",
+   "comment": ""
+  },
+  {
+   "t": "替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……",
+   "url": "https://www.ifanr.com/1700309?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-10T10:38:07+08:00",
+   "sum": "如何在创始人的个人影响力之外，建立成熟且有效的管理机制，已经成了和研发下一代 GPU 同样值得重视的问题。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+   "url": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-10T10:28:26+08:00",
+   "sum": "大家好，才是真的好 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+   "url": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "商业",
+   "ts": "2026-12-10T08:09:32+08:00",
+   "sum": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "爱奇艺崩了",
-    "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B4%A9%E4%BA%86",
-    "heat": "160万"
-   },
-   {
-    "t": "辞退互扇耳光老师舆论为何不买账",
-    "url": "https://s.weibo.com/weibo?q=%E8%BE%9E%E9%80%80%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%80%81%E5%B8%88%E8%88%86%E8%AE%BA%E4%B8%BA%E4%BD%95%E4%B8%8D%E4%B9%B0%E8%B4%A6",
-    "heat": "89万"
-   },
-   {
-    "t": "AI赋能千行百业激活消费新动能",
-    "url": "https://s.weibo.com/weibo?q=AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD",
-    "heat": "74万"
-   },
-   {
-    "t": "豆包向全国教师赠送6个月会员",
-    "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85%E5%90%91%E5%85%A8%E5%9B%BD%E6%95%99%E5%B8%88%E8%B5%A0%E9%80%816%E4%B8%AA%E6%9C%88%E4%BC%9A%E5%91%98",
-    "heat": "74万"
-   },
-   {
-    "t": "互扇巴掌老师说承受巨大压力",
-    "url": "https://s.weibo.com/weibo?q=%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E8%80%81%E5%B8%88%E8%AF%B4%E6%89%BF%E5%8F%97%E5%B7%A8%E5%A4%A7%E5%8E%8B%E5%8A%9B",
-    "heat": "73万"
-   },
-   {
-    "t": "云初令",
-    "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4",
-    "heat": "73万"
-   },
-   {
-    "t": "网红让老人喝西梅汁致其腹泻并录像",
-    "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E7%BA%A2%E8%AE%A9%E8%80%81%E4%BA%BA%E5%96%9D%E8%A5%BF%E6%A2%85%E6%B1%81%E8%87%B4%E5%85%B6%E8%85%B9%E6%B3%BB%E5%B9%B6%E5%BD%95%E5%83%8F",
-    "heat": "72万"
-   },
-   {
-    "t": "湖南卫视跨年阵容最新版",
-    "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E6%9C%80%E6%96%B0%E7%89%88",
-    "heat": "72万"
-   },
-   {
-    "t": "国乒男单总决赛2战2负",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E7%94%B7%E5%8D%95%E6%80%BB%E5%86%B3%E8%B5%9B2%E6%88%982%E8%B4%9F",
-    "heat": "72万"
-   },
-   {
-    "t": "中央经济工作会议在京举行",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E4%BA%AC%E4%B8%BE%E8%A1%8C",
-    "heat": "71万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "第一视角看复联5上海见面会",
-    "url": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92%E7%9C%8B%E5%A4%8D%E8%81%945%E4%B8%8A%E6%B5%B7%E8%A7%81%E9%9D%A2%E4%BC%9A",
-    "heat": ""
-   },
-   {
-    "t": "原神冰之女皇角色PV",
-    "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%A7%92%E8%89%B2PV",
-    "heat": ""
-   },
-   {
-    "t": "外媒称DeepSeek正筹划上市",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A4%96%E5%AA%92%E7%A7%B0DeepSeek%E6%AD%A3%E7%AD%B9%E5%88%92%E4%B8%8A%E5%B8%82",
-    "heat": ""
-   },
-   {
-    "t": "LEV vs TE VCT",
-    "url": "https://search.bilibili.com/all?keyword=LEV%20vs%20TE%20VCT",
-    "heat": ""
-   },
-   {
-    "t": "珠海航展上的模型都是真的吗",
-    "url": "https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%B8%8A%E7%9A%84%E6%A8%A1%E5%9E%8B%E9%83%BD%E6%98%AF%E7%9C%9F%E7%9A%84%E5%90%97",
-    "heat": ""
-   },
-   {
-    "t": "特朗普家族为何盯上体育生意",
-    "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%B6%E6%97%8F%E4%B8%BA%E4%BD%95%E7%9B%AF%E4%B8%8A%E4%BD%93%E8%82%B2%E7%94%9F%E6%84%8F",
-    "heat": ""
-   },
-   {
-    "t": "战术复盘张本智和险胜林昀儒",
-    "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E6%9C%AF%E5%A4%8D%E7%9B%98%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C%E9%99%A9%E8%83%9C%E6%9E%97%E6%98%80%E5%84%92",
-    "heat": ""
-   },
-   {
-    "t": "谷歌AI攻克数学难题展现何种能力",
-    "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B",
-    "heat": ""
-   },
-   {
-    "t": "8K实拍歼-20A高能瞬间",
-    "url": "https://search.bilibili.com/all?keyword=8K%E5%AE%9E%E6%8B%8D%E6%AD%BC-20A%E9%AB%98%E8%83%BD%E7%9E%AC%E9%97%B4",
-    "heat": ""
-   },
-   {
-    "t": "WTT香港总决赛周启豪2-4雨果",
-    "url": "https://search.bilibili.com/all?keyword=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E5%91%A8%E5%90%AF%E8%B1%AA2-4%E9%9B%A8%E6%9E%9C",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "创新是引领发展的第一动力",
-    "url": "https://m.baidu.com/s?word=%E5%88%9B%E6%96%B0%E6%98%AF%E5%BC%95%E9%A2%86%E5%8F%91%E5%B1%95%E7%9A%84%E7%AC%AC%E4%B8%80%E5%8A%A8%E5%8A%9B&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "中央定调：明年继续“国补”",
-    "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%EF%BC%9A%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "王兴兴当选新职",
-    "url": "https://m.baidu.com/s?word=%E7%8E%8B%E5%85%B4%E5%85%B4%E5%BD%93%E9%80%89%E6%96%B0%E8%81%8C&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "中式生活何以走红海外",
-    "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "适当提高退休人员基本养老金",
-    "url": "https://m.baidu.com/s?word=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "云南大叔8年用废铁手搓300多辆车",
-    "url": "https://m.baidu.com/s?word=%E4%BA%91%E5%8D%97%E5%A4%A7%E5%8F%948%E5%B9%B4%E7%94%A8%E5%BA%9F%E9%93%81%E6%89%8B%E6%90%93300%E5%A4%9A%E8%BE%86%E8%BD%A6&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "抢跑胖东来 郑州酒店老板们杀疯了",
-    "url": "https://m.baidu.com/s?word=%E6%8A%A2%E8%B7%91%E8%83%96%E4%B8%9C%E6%9D%A5+%E9%83%91%E5%B7%9E%E9%85%92%E5%BA%97%E8%80%81%E6%9D%BF%E4%BB%AC%E6%9D%80%E7%96%AF%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "女子告男友强奸后复合遇害一审开庭",
-    "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "A股大手笔“红包雨”要来了",
-    "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%A4%A7%E6%89%8B%E7%AC%94%E2%80%9C%E7%BA%A2%E5%8C%85%E9%9B%A8%E2%80%9D%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "巴西一市长晨练期间在主干道上遭枪杀",
-    "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
