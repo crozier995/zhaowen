@@ -1,7 +1,127 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
  "date": "2026-12-11",
- "updated": "20:20",
+ "updated": "20:28",
  "items": [
+  {
+   "t": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+   "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-11T23:35:19+08:00",
+   "sum": "曾經的軍隊指揮官，加迪·艾森科特（Gadi Eisenkot）終結了本雅明·內塔尼亞胡（Benjamin Netanyahu）的長期執政，實現以色列久違的政治輪替。",
+   "img": "data/img/2026-12-11_00.png",
+   "comment": ""
+  },
+  {
+   "t": "Dario Amodei 想要杀死开放权重模型",
+   "url": "https://www.solidot.org/story?sid=86148",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-11T23:23:29+08:00",
+   "sum": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受过 Anthropic 公司的巨额资助。名叫 Public First Action 的组织也是 Gottheimer 的支持者，而 Anthropic 向该组织捐赠了至少 4000 万美元。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "寒冷的天气有助于缓解忧郁症",
+   "url": "https://www.solidot.org/story?sid=86147",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-11T23:10:28+08:00",
+   "sum": "最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。研究人员强调需要更大规模的研究去判断效果。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "在纽约看决赛、逛中央公园、吃披萨 | 英雄联盟 S16 决赛游记",
+   "url": "https://www.gcores.com/radios/223157",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-11T23:00:00+08:00",
+   "sum": "本期时间轴制作：老斧子 上个月，我代表机核网前往纽约，现场观看了《英雄联盟》S16全球总决赛的决赛。赛场之外，我也在这座城市有了不少新鲜的体验和见闻。所以今天就拉上四十二和萝卜从出发那天讲起，一起聊聊我的纽约六天五夜之旅。",
+   "img": "data/img/2026-12-11_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
+   "url": "https://www.solidot.org/story?sid=86146",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-11T22:31:00+08:00",
+   "sum": "NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyssey 的名字致敬了库布里克（Stanley Kubrick）的电影《2001: A Space Odyssey》，于 2001 年 4 月 7 日搭乘波音的 Delta II 火箭从佛罗里达州卡纳维拉尔角发射升空，当年 10 月 24 日抵达火星，最终进入了一条距离火星表面 450 公里的极地轨道。在逾 25 年服役期间，它发现了火星极地附近大量的冰沉积物，为火星地表的漫游车提供了与地球通信的中继通信链路。Mars Odyssey 配有 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《装甲核心》新作《ARMORED CORE PRISONER’S VIGIL》公布，2027年发售",
+   "url": "https://www.gcores.com/articles/223392",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-11T22:30:00+08:00",
+   "sum": "代南梦宫娱乐宣布，与FromSoftware共同开发的全新动作游戏《ARMORED CORE PRISONER’S VIGIL》（中文名称待定）将于2027年上市。 《ARMORED CORE PRISONER’S VIGIL》首支宣传视频： <内嵌内容，请前往机核查看> 《ARMORED CORE PRISONER’S VIGIL》游戏简介 本作为可以自由替换零件，打造出自己理想中的机器人、完成各式各样任务的机器人动作游戏《机战佣兵》系列最新作。 各式各样的特色零件，让机体组装有更多丰富的选择，并新增满足各种游玩风格的新要素，完成更进一步的进化。机器人所独有的魄力十足的三维立体机动动作，与在 …（截断，全文见原文）",
+   "img": "data/img/2026-12-11_05.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《女神异闻录》系列30周年纪念视频亮相“The Game Awards 2026”",
+   "url": "https://www.gcores.com/articles/223444",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-11T21:55:05+08:00",
+   "sum": "世嘉宣布，全球累计销量突破3000万份的ATLUS作品“女神异闻录”系列于“The Game Awards 2026”发布了特别视频。于美国洛杉矶举办的全球顶级游戏盛典 The Game Awards 2026 上，伴随管弦乐队的现场演奏，现场播放了“女神异闻录”系列30周年纪念特别视频。 <内嵌内容，请前往机核查看>",
+   "img": "data/img/2026-12-11_06.webp",
+   "comment": ""
+  },
+  {
+   "t": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+   "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-11T21:53:26+08:00",
+   "sum": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+   "img": "data/img/2026-12-11_07.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《黎明杀机》WePlay 上海站圆满收官，留下令人难忘的中国之旅",
+   "url": "https://www.gcores.com/articles/223443",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-11T21:49:55+08:00",
+   "sum": "阔别近十年后，《黎明杀机》重返中国，留下了一段令人难忘的旅程。在 11 月 21 日至 22 日举办的 WePlay 上海站上，Behaviour Interactive 团队与玩家共度了精彩的两天：他们与粉丝交流、分享游戏新消息，也亲身感受到了中国玩家对《黎明杀机》始终如一的热爱与热情。 上海留下的美好回忆 今年的 WePlay 现场人潮涌动，数千名访客来到《黎明杀机》展台。对玩家而言，这是一次难得的机会，让大家暂时走出恶灵幻境，与那些共同创造这个世界的人们相聚。 此处观看 BHVR x WePlay2026 | 精彩回顾视频： <内嵌内容，请前往机核查看> 从展馆内的各种庆祝活动——包括 …（截断，全文见原文）",
+   "img": "data/img/2026-12-11_08.webp",
+   "comment": ""
+  },
+  {
+   "t": "紐約地鐵有多少罪案？",
+   "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "生活",
+   "ts": "2026-12-11T21:49:05+08:00",
+   "sum": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。",
+   "img": "data/img/2026-12-11_09.png",
+   "comment": ""
+  },
+  {
+   "t": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+   "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "科学",
+   "ts": "2026-12-11T21:34:06+08:00",
+   "sum": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。",
+   "img": "data/img/2026-12-11_10.jpg",
+   "comment": ""
+  },
+  {
+   "t": "2027 年极有可能是有记录以来最热的一年",
+   "url": "https://www.solidot.org/story?sid=86145",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-11T21:32:30+08:00",
+   "sum": "英国气象局警告 2027 年极有可能是有记录以来最热的一年。2027 年全球平均气温预计将比 1850-1900 年平均水平高 1.58°C-1.82°C，中值为高 1.70°C。如果这一预计正确，这将是全球气温连续第五年比 1850 年以来的 50 年平均水平高至少 1.4°C。自工业革命以来，地球全球平均气温上升的主要原因是大气温室气体浓度不断增加。今年发生的厄尔尼诺现象也是导致目前全球平均气温偏高的因素之一，与温室气体的长期影响相比，厄尔尼诺现象的影响是暂时的，且幅度较小。英国气象局气温预测团队负责人 Adam Scaife 教授称，厄尔尼诺现象每增强 1 度，次年全球平均气温会升高约 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
   {
    "t": "这届TGA，藏着多少跨国协作的新故事？",
    "url": "https://www.gcores.com/articles/223435",
@@ -9,7 +129,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T20:00:00+08:00",
    "sum": "作者：柏亚舟 每年12月的第二个周五，全球众多游戏玩家和从业者都会把目光投向同一个地方，有人关心奖项花落谁家，也有人只把它当做又一次大规模“看饼”的机会。 北京时间12月11日上午，2026年游戏大奖（The Game Awards，简称TGA2026）在洛杉矶如期拉开帷幕。一定意义上，TGA早已不仅是一场决定年度桂冠归属的颁奖礼，更是一面折射全球游戏工业风向的棱镜——哪些品类正在迎来技术跃迁，哪些长青IP仍在不断打破边界，以及全球不同地区的研发力量正在以怎样的方式重新排列组合。 很多人也都能看到的另一个侧面是，大家对中国元素在TGA的定位，态度上也在发生着变化。最开始，很多人会掰着指头数这台 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_00.jpg",
+   "img": "data/img/2026-12-11_12.jpg",
    "comment": ""
   },
   {
@@ -219,7 +339,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "世界",
    "ts": "2026-12-11T19:19:33+08:00",
    "sum": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
-   "img": "data/img/2026-12-11_21.jpg",
+   "img": "data/img/2026-12-11_33.jpg",
    "comment": ""
   },
   {
@@ -269,7 +389,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T18:38:36+08:00",
    "sum": "【机事本】是机核文章区的栏目，每周五更新。每周五下班之前，我们会收集几位编辑的“小作文”，题材随意，立意自选，栏目名取自Windows系统自带的最轻便的文本编辑器，代表“轻便与畅快”。 本周出场人物：鼠鼠，白广大，Samiii 鼠鼠：今天起太早导致的胡言乱语环节 我一直有着一种强烈的收集癖，从之前追kpop收集小卡，到现在玩游戏习惯性打白金奖杯。捋了一下今年我打到全成就的游戏有10款，耗费时间最长的比如007、影之刃、生化9（为了里昂玩了四个周目）。 到了年底终于玩到了GTA6，游戏工业史上的奇..巅峰（今天玩的核直播TGA时候的梗）。把自己玩进去了，雷奥奈达太真了，真到我现在走在北京街上看见 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_26.jpg",
+   "img": "data/img/2026-12-11_38.jpg",
    "comment": ""
   },
   {
@@ -279,7 +399,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "世界",
    "ts": "2026-12-11T18:07:58+08:00",
    "sum": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
-   "img": "data/img/2026-12-11_27.jpg",
+   "img": "data/img/2026-12-11_39.jpg",
    "comment": ""
   },
   {
@@ -309,7 +429,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T17:38:30+08:00",
    "sum": "游戏策划·开发·运营为主营业务的Cygames, Inc.（以下简称Cygames）已发布与设计制作·游戏策划为主营业务的子公司CyDesignation, Inc.共同开发的电影式RPG《LOST ORDER 落逝录》的新预告片。 本作可在Steam、iOS、Android平台上免费游玩，预计于2027年全球同步上线。 <内嵌内容，请前往机核查看> ■ 《LOST ORDER 落逝录》 概要 本作集恢弘的世界观、厚重的剧情、富有策略性的战斗玩法与精美的画面于一身，是堪称“电影式RPG”的巅峰之作。 《碧蓝幻想》 与 《赛马娘 Pretty Derby》 的开发商Cygames将为您带来跨越时 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_30.jpg",
+   "img": "data/img/2026-12-11_42.jpg",
    "comment": ""
   },
   {
@@ -319,7 +439,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T17:34:58+08:00",
    "sum": "IO Interactive今日公布《007 初露锋芒》首个 DLC「阿列夫之王」的全新预告片，该内容将于2027年2月推出。多次荣获格莱美奖的莱尼·克拉维茨将再度饰演阿列夫的海盗之王巴瓦马，格莱美奖得主Doja Cat（豆荚猫）也将加盟演员阵容，饰演巴瓦马的保镖妮妮。 <内嵌内容，请前往机核查看> 自2026年5月27日发售以来，《007 初露锋芒》全平台销量已突破500万份，成为IO Interactive迄今销售速度最快、评价最高的游戏。在这一新任务推出之前，免费DLC「孤注一掷」已于12月10日上线，带来全新特工装置G2眼镜装置、全新游戏模式“加倍或死亡”，以及全新战役难度“命只有一条 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_31.jpg",
+   "img": "data/img/2026-12-11_43.jpg",
    "comment": ""
   },
   {
@@ -329,7 +449,17 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "世界",
    "ts": "2026-12-11T17:01:26+08:00",
    "sum": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。",
-   "img": "data/img/2026-12-11_32.jpg",
+   "img": "data/img/2026-12-11_44.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Episode 25: “你根本不懂东北”：谁有资格解释一个地方？和清华历史学者宋念申聊聊人为什么要研究任何事",
+   "url": "https://www.gcores.com/radios/223451",
+   "src": "机核",
+   "cat": "科学",
+   "ts": "2026-12-11T17:00:00+08:00",
+   "sum": "本期嘉宾是历史学者宋念申。他最近的新书《西塔》很受欢迎，此前他也著有《划界》《制造亚洲》《发现东亚》等作品。不过这期对谈并不以聊书为主。 在汉洋看来，宋老师是一位非常「奇特」的学者：当今天许多研究都在聚焦越来越细小的切片时，他始终在追问那些大问题：现代国家如何形成，国与国之间怎样划界，「亚洲」这个词又究竟意味着什么？ 这期节目我们从东北聊起，东北究竟可以怎样想象；作为学者，该如何找到自己的志趣与研究方向；以及面对 AI 的冲击，我们还有怎样的选择。 节目最后，三人还做了一个有趣的实验：一起构想一本发生在二十世纪初东亚的小说——如果由宋老师来写，其中会出现哪些角色，他们之间又会发生怎样的故事？ …（截断，全文见原文）",
+   "img": "data/img/2026-12-11_45.jpg",
    "comment": ""
   },
   {
@@ -339,7 +469,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T17:00:00+08:00",
    "sum": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "img": "data/img/2026-12-11_33.jpg",
+   "img": "data/img/2026-12-11_46.jpg",
    "comment": ""
   },
   {
@@ -359,7 +489,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T16:38:49+08:00",
    "sum": "北京时间12月11日早上8点30分，TGA 2026（The Game Awards 2026）在美国洛杉矶孔雀剧院（Peacock Theater）举行。由灵游坊（S-GAME）开发的3A武侠动作游戏《影之刃零》获得了今年的「最佳动作游戏」奖项。 值得一提的是，《影之刃零》的创意监制与核心动捕演员——国际功夫巨星甄子丹先生，作为本届TGA的特邀嘉宾出席典礼，为「最佳影视游戏改编」奖项颁奖。 最值得恭喜的是，《影之刃零》拿下了「最佳动作游戏」奖项，可以说是实至名归。在过去几年里，体力条管理、慢节奏、死亡高惩罚的“魂系”玩法是动作游戏的主流，也是硬核动作游戏的标配。但《影之刃零》却极其大胆地走出 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_35.png",
+   "img": "data/img/2026-12-11_48.png",
    "comment": ""
   },
   {
@@ -379,7 +509,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "cat": "游戏",
    "ts": "2026-12-11T16:24:45+08:00",
    "sum": "大家好，欢迎收听手动存档，我是RED。十一期间，我和老朋友REX一起去天津参加了一场格斗游戏线下比赛，以此为契机，我们也想聊聊各自的格斗游戏记忆，于是就有了这一期节目。这是一期很随机的节目，有很重的个人滤镜，对作品和角色并非客观中立的评价，请大家酌情收听。 ▽ 00:57 One More Round 2026激战正酣 12:23 人生最初的格斗游戏记忆 28:39 最爱格斗游戏TOP 5x2 01:17:46 最爱格斗游戏角色荣誉提名 01:30:28 猜猜猜！最爱格斗游戏角色TOP 10x2 02:08:44 格斗游戏跨越时间的无穷魅力 02:18:09 那一刻，我爱上了格斗游戏 ▽ 主播 …（截断，全文见原文）",
-   "img": "data/img/2026-12-11_37.png",
+   "img": "data/img/2026-12-11_50.png",
    "comment": ""
   },
   {
@@ -401,164 +531,106 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-11"]={
    "sum": "加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 2026 年 2 月至 6 月这部 iPhone 至少遭到过五次入侵。Natthaphong 以及民主党领导人和前总理 ​Abhisit Vejjajiva 在 11 月表示他们收到了苹果的安全警告，称他们的手机成为间谍软件的攻击目标。公民实验室是应 Natthaphong 本人的请求对手机进行了分析，经其同意发布了调查结果。",
    "img": "",
    "comment": ""
+  },
+  {
+   "t": "时代杂志年度人物是 Dario Amodei",
+   "url": "https://www.solidot.org/story?sid=86141",
+   "src": "Solidot",
+   "cat": "商业",
+   "ts": "2026-12-11T15:37:15+08:00",
+   "sum": "《时代》杂志的年度人物是 Anthropic 联合创始人兼 CEO Dario Amodei。现年 43 岁的 Amodei 毕业于斯坦福大学。在从 OpenAI 离职后他在 2021 年与妹妹共同创办了 Anthropic。仅仅相隔不到六年时间，Anthropic 于 2026 年 11 月 19 日上市，筹资 810 亿美元，估值 1.5 万亿美元，创下了 IPO 发行规模的历史纪录。据彭博社估计，这位出生于加州、拥有普林斯顿大学生物物理学博士学位的 CEO 目前身家约 287 亿美元。《时代》与 Anthropic 存在利益关系：其所有者 Marc Benioff 是 Salesforc …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "奧斯威辛倖存者吉內特·科林卡逝世 終年101歲",
+   "url": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-11T15:32:21+08:00",
+   "sum": "她將人生後半段投入向年輕一代講述大屠殺歷史。",
+   "img": "data/img/2026-12-11_54.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《影之刃零》赢得 TGA 最佳动作游戏",
+   "url": "https://www.solidot.org/story?sid=86140",
+   "src": "Solidot",
+   "cat": "游戏",
+   "ts": "2026-12-11T15:00:44+08:00",
+   "sum": "《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。GTA 6 赢得了 TGA 年度游戏奖、最佳游戏指导、玩家之声、最佳叙事、最佳音乐、最佳音效设计、最佳表演、最佳动作冒险等主要奖项， 最佳艺术指导授予了《塞尔达传说：时之笛》重制版。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "艾森科特成為以色列新總理 將如何改變這個國家？",
+   "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-11T14:50:50+08:00",
+   "sum": "這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。",
+   "img": "data/img/2026-12-11_56.jpg",
+   "comment": ""
+  },
+  {
+   "t": "亚马逊原住民 750 年前就会制作面包",
+   "url": "https://www.solidot.org/story?sid=86139",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-11T14:29:38+08:00",
+   "sum": "根据发表在《科学》期刊上的一项亚马逊雨林考古研究，至少在 750 年前原住民社区就已经在用木薯、本地块茎植物和玉米制作并保存面包。面包是人类最古老的食物加工技术之一。来自近东和地中海地区的考古证据表明，面包制作的历史至少可追溯至 1 万 4400 年前；而面包可能独立起源于世界不同地区。然而热带地区（尤其在亚马逊一带）面包制作的起源仍知之甚少，因为植物性食物和许多其他易腐材料一样，很少能在考古记录中得以保存。研究人员分析了 44 个得到保存的原住民面包（pães-de-índio）。放射性碳测年显示，部分样本已有 700 多年历史；淀粉分析则鉴定出多种成分，包括木薯、野生马铃薯、玉米、辣椒和棕 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+   "url": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "游戏",
+   "ts": "2026-12-11T13:17:44+08:00",
+   "sum": "诸神之战 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+   "url": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科学",
+   "ts": "2026-12-11T12:41:31+08:00",
+   "sum": "技术之外，智己也在研究怎么做好一辆家用车 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
+   "url": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "科学",
+   "ts": "2026-12-11T08:12:07+08:00",
+   "sum": "國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。",
+   "img": "data/img/2026-12-11_60.jpg",
+   "comment": ""
+  },
+  {
+   "t": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
+   "url": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-11T08:11:56+08:00",
+   "sum": "所羅門群島與澳洲簽署歷史性條約，排除外國軍事基地並將澳洲定為首選安全夥伴，專家認為此舉限制北京安全存在，但中國經濟影響力仍在。",
+   "img": "data/img/2026-12-11_61.jpg",
+   "comment": ""
+  },
+  {
+   "t": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+   "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "游戏",
+   "ts": "2026-12-11T08:10:18+08:00",
+   "sum": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "浙江大姐在巴基斯坦18年每天后悔",
-    "url": "https://s.weibo.com/weibo?q=%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%A7%90%E5%9C%A8%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A618%E5%B9%B4%E6%AF%8F%E5%A4%A9%E5%90%8E%E6%82%94",
-    "heat": "111万"
-   },
-   {
-    "t": "B站因电诈问题被约谈",
-    "url": "https://s.weibo.com/weibo?q=B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88",
-    "heat": "83万"
-   },
-   {
-    "t": "数读中央经济工作会议",
-    "url": "https://s.weibo.com/weibo?q=%E6%95%B0%E8%AF%BB%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
-    "heat": "64万"
-   },
-   {
-    "t": "云初令热度",
-    "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E7%83%AD%E5%BA%A6",
-    "heat": "41万"
-   },
-   {
-    "t": "王晓东被双开",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80",
-    "heat": "35万"
-   },
-   {
-    "t": "九尾官宣加入DRGTCG",
-    "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%B0%BE%E5%AE%98%E5%AE%A3%E5%8A%A0%E5%85%A5DRGTCG",
-    "heat": "35万"
-   },
-   {
-    "t": "镇政府4小时还清4年欠债太荒诞",
-    "url": "https://s.weibo.com/weibo?q=%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%854%E5%B9%B4%E6%AC%A0%E5%80%BA%E5%A4%AA%E8%8D%92%E8%AF%9E",
-    "heat": "34万"
-   },
-   {
-    "t": "谷江山不想人生重要时刻成谈资",
-    "url": "https://s.weibo.com/weibo?q=%E8%B0%B7%E6%B1%9F%E5%B1%B1%E4%B8%8D%E6%83%B3%E4%BA%BA%E7%94%9F%E9%87%8D%E8%A6%81%E6%97%B6%E5%88%BB%E6%88%90%E8%B0%88%E8%B5%84",
-    "heat": "34万"
-   },
-   {
-    "t": "白小纯进刺激杯体坛大名单",
-    "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%9B%E5%88%BA%E6%BF%80%E6%9D%AF%E4%BD%93%E5%9D%9B%E5%A4%A7%E5%90%8D%E5%8D%95",
-    "heat": "34万"
-   },
-   {
-    "t": "云初令",
-    "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4",
-    "heat": "34万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "2026年度热梗盲盒上线",
-    "url": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E7%83%AD%E6%A2%97%E7%9B%B2%E7%9B%92%E4%B8%8A%E7%BA%BF",
-    "heat": ""
-   },
-   {
-    "t": "鸣潮年度篇章前瞻",
-    "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E5%B9%B4%E5%BA%A6%E7%AF%87%E7%AB%A0%E5%89%8D%E7%9E%BB",
-    "heat": ""
-   },
-   {
-    "t": "考前一晚速通四六级",
-    "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E5%89%8D%E4%B8%80%E6%99%9A%E9%80%9F%E9%80%9A%E5%9B%9B%E5%85%AD%E7%BA%A7",
-    "heat": ""
-   },
-   {
-    "t": "Vitality爆冷出局",
-    "url": "https://search.bilibili.com/all?keyword=Vitality%E7%88%86%E5%86%B7%E5%87%BA%E5%B1%80",
-    "heat": ""
-   },
-   {
-    "t": "羊年拜年纪预约正式启动",
-    "url": "https://search.bilibili.com/all?keyword=%E7%BE%8A%E5%B9%B4%E6%8B%9C%E5%B9%B4%E7%BA%AA%E9%A2%84%E7%BA%A6%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8",
-    "heat": ""
-   },
-   {
-    "t": "AI挑战解决哥德巴赫猜想",
-    "url": "https://search.bilibili.com/all?keyword=AI%E6%8C%91%E6%88%98%E8%A7%A3%E5%86%B3%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3",
-    "heat": ""
-   },
-   {
-    "t": "FURIA vs Spirit 新加坡Major",
-    "url": "https://search.bilibili.com/all?keyword=FURIA%20vs%20Spirit%20%E6%96%B0%E5%8A%A0%E5%9D%A1Major",
-    "heat": ""
-   },
-   {
-    "t": "考研数学高数最后一课",
-    "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%AB%98%E6%95%B0%E6%9C%80%E5%90%8E%E4%B8%80%E8%AF%BE",
-    "heat": ""
-   },
-   {
-    "t": "TGA年度评选与新游汇总",
-    "url": "https://search.bilibili.com/all?keyword=TGA%E5%B9%B4%E5%BA%A6%E8%AF%84%E9%80%89%E4%B8%8E%E6%96%B0%E6%B8%B8%E6%B1%87%E6%80%BB",
-    "heat": ""
-   },
-   {
-    "t": "AG vs VIT VCT",
-    "url": "https://search.bilibili.com/all?keyword=AG%20vs%20VIT%20VCT",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "习近平将赴美国出席G20峰会",
-    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "王晓东被“双开”",
-    "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "哔哩哔哩被约谈",
-    "url": "https://m.baidu.com/s?word=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "中国汽车如何“扎根”全球市场",
-    "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "手机还是便宜不了！等等党可能又输了",
-    "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E8%BF%98%E6%98%AF%E4%BE%BF%E5%AE%9C%E4%B8%8D%E4%BA%86%EF%BC%81%E7%AD%89%E7%AD%89%E5%85%9A%E5%8F%AF%E8%83%BD%E5%8F%88%E8%BE%93%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "杨利伟：2030年前中国人会上月球",
-    "url": "https://m.baidu.com/s?word=%E6%9D%A8%E5%88%A9%E4%BC%9F%EF%BC%9A2030%E5%B9%B4%E5%89%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E4%BC%9A%E4%B8%8A%E6%9C%88%E7%90%83&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "爱吃苹果糖的人天塌了",
-    "url": "https://m.baidu.com/s?word=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "国常会：靠前发力保持经济平稳运行",
-    "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%B8%B8%E4%BC%9A%EF%BC%9A%E9%9D%A0%E5%89%8D%E5%8F%91%E5%8A%9B%E4%BF%9D%E6%8C%81%E7%BB%8F%E6%B5%8E%E5%B9%B3%E7%A8%B3%E8%BF%90%E8%A1%8C&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "河南湖北等地将迎大暴雪",
-    "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E6%B9%96%E5%8C%97%E7%AD%89%E5%9C%B0%E5%B0%86%E8%BF%8E%E5%A4%A7%E6%9A%B4%E9%9B%AA&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "王菲谢霆锋一起从香港返京",
-    "url": "https://m.baidu.com/s?word=%E7%8E%8B%E8%8F%B2%E8%B0%A2%E9%9C%86%E9%94%8B%E4%B8%80%E8%B5%B7%E4%BB%8E%E9%A6%99%E6%B8%AF%E8%BF%94%E4%BA%AC&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
