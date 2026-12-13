@@ -1,7 +1,37 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
  "date": "2026-12-12",
- "updated": "20:28",
+ "updated": "18:18",
  "items": [
+  {
+   "t": "在音乐节上蚊子对缺少责任感的人更感兴趣",
+   "url": "https://www.solidot.org/story?sid=86150",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-12T23:59:16+08:00",
+   "sum": "根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需要少喝啤酒或者少与人同床共枕，虽然这么做可能会减少生活的乐趣。研究人员邀请荷兰 Lowlands 音乐节的成年参与者填写匿名问卷，内容包括从个人卫生到物质使用等。然后研究人员要求每位参与者向一个装有蚊子和糖喂食器的有机玻璃盒吹气。通过这种方式激活蚊子后，参与者将右臂贴在笼子侧面，笼壁上的小孔能让参与者身上的气味分子飘进去，同时能防止蚊子叮咬。盒子下方架设的摄像头记录下了每只蚊子试图落在参与者手臂上的次数。有 524 名参与者参与研究，在剔除了使用驱蚊剂 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "科学家揭示灯塔水母返老还童的秘密",
+   "url": "https://www.solidot.org/story?sid=86149",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-12T23:29:27+08:00",
+   "sum": "灯塔水母（Turritopsis dohrnii）当遭遇环境压力或自身衰老时，成年的水母体会停止正常生命进程，身体萎缩并变成一个包囊，最终重新生长出幼年的水螅体群体，完成一次返老还童的逆向发育，理论上可以不老不死。研究团队从意大利海域采集了灯塔水母群体，在实验室里成功连续培育了 8 年，借助多组学测序和显微成像技术，研究人员追踪了灯塔水母逆转的每一个阶段。在外观上，成年水母体会依次经历“四叶期”和“气泡期”，随后缩成一团，表面分泌出一层起保护作用的几丁质外壳，并在附着基底后长出匍匐茎和全新的幼年水螅体。整个过程通常只需约一周时间。而在微观层面，水母的细胞总数骤减了约 8 倍，原本高度特化的肌肉 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "高朋满座，核周报 12.12",
+   "url": "https://www.gcores.com/radios/223158",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-12T23:00:00+08:00",
+   "sum": "本期时间轴制作：佟和 本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
+   "img": "data/img/2026-12-12_02.png",
+   "comment": ""
+  },
   {
    "t": "比利时首相前往王宫提交辞呈",
    "url": "https://www.jiemian.com/article/15440726.html",
@@ -229,7 +259,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "cat": "游戏",
    "ts": "2026-12-12T18:31:00+08:00",
    "sum": "Daedalic Entertainment 与 Three Headed Monkey Studios 今日公布了《鬼灵精探》（Ghost Haunting）的发售日期。 这款致敬90年代点击式冒险经典之作的新作在德国独立游戏展示会上公布发售日期，灵感来自《猴岛小英雄》《疯狂时代》等作品。 <内嵌内容，请前往机核查看> 这款点击式冒险游戏将于 2027年3月10日 发售。发售日期在 German Indie Showcase 上正式揭晓，同时公开的还有一支全新短预告片，其中展示了此前未曾曝光的游戏画面。 Steam地址： https://store.steampowered.com/app/ …（截断，全文见原文）",
-   "img": "data/img/2026-12-12_22.webp",
+   "img": "data/img/2026-12-12_25.webp",
    "comment": ""
   },
   {
@@ -239,7 +269,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "cat": "游戏",
    "ts": "2026-12-12T18:30:00+08:00",
    "sum": "别人眼中的废品，或许正是另一个人的宝藏；有时，只需几块木制拼图，就能让心绪慢慢平静下来。在 Women-Led Games Showcase: The Game Awards Edition 上，Daedalic Entertainment 带来了两个截然不同的游戏世界：一款是即将推出、以游戏史上最著名的垃圾星球为舞台的生存冒险游戏 《德波尼亚求生 - Surviving Deponia》 ；另一款则是由主创开发者 Julia Prohorova 打造的温馨立体模型解谜游戏 Woodo（木木屋） 。后者已于今日在 Steam 推出免费内容更新。 《德波尼亚求生 - Surviving Depo …（截断，全文见原文）",
-   "img": "data/img/2026-12-12_23.webp",
+   "img": "data/img/2026-12-12_26.webp",
    "comment": ""
   },
   {
@@ -269,7 +299,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "cat": "游戏",
    "ts": "2026-12-12T18:00:00+08:00",
    "sum": "在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西。",
-   "img": "data/img/2026-12-12_26.jpg",
+   "img": "data/img/2026-12-12_29.jpg",
    "comment": ""
   },
   {
@@ -289,7 +319,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "cat": "游戏",
    "ts": "2026-12-12T10:00:00+08:00",
    "sum": "留个档 （Zhuang Ge B） Nad 扮演 瑞稀 蛙蛙 扮演 卢西奥 弧弧 扮演 他自己",
-   "img": "data/img/2026-12-12_28.jpg",
+   "img": "data/img/2026-12-12_31.jpg",
    "comment": ""
   },
   {
@@ -299,7 +329,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "cat": "游戏",
    "ts": "2026-12-12T10:00:00+08:00",
    "sum": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。 惊悚又独特 Miss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。 凭借打造《黎明杀机》及Behaviour Interactive超过一亿玩家社 …（截断，全文见原文）",
-   "img": "data/img/2026-12-12_29.webp",
+   "img": "data/img/2026-12-12_32.webp",
    "comment": ""
   },
   {
@@ -332,163 +362,5 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-12"]={
    "img": "data/img/2026-12-12_32.jpg",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "六级答案",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88",
-    "heat": "118万"
-   },
-   {
-    "t": "六级",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7",
-    "heat": "86万"
-   },
-   {
-    "t": "青知讲说人",
-    "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA",
-    "heat": "66万"
-   },
-   {
-    "t": "王嘉尔演唱会取消",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%98%89%E5%B0%94%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88",
-    "heat": "65万"
-   },
-   {
-    "t": "塞尔维亚爆炸已超1000人受伤",
-    "url": "https://s.weibo.com/weibo?q=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E5%B7%B2%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4",
-    "heat": "51万"
-   },
-   {
-    "t": "汪苏泷鹿晗去了周兴哲演唱会",
-    "url": "https://s.weibo.com/weibo?q=%E6%B1%AA%E8%8B%8F%E6%B3%B7%E9%B9%BF%E6%99%97%E5%8E%BB%E4%BA%86%E5%91%A8%E5%85%B4%E5%93%B2%E6%BC%94%E5%94%B1%E4%BC%9A",
-    "heat": "43万"
-   },
-   {
-    "t": "六级作文 没看懂",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%20%E6%B2%A1%E7%9C%8B%E6%87%82",
-    "heat": "32万"
-   },
-   {
-    "t": "王艺迪vs早田希娜",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%89%BA%E8%BF%AAvs%E6%97%A9%E7%94%B0%E5%B8%8C%E5%A8%9C",
-    "heat": "31万"
-   },
-   {
-    "t": "六级作文",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87",
-    "heat": "31万"
-   },
-   {
-    "t": "华为MateX8珠海航展实拍",
-    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BAMateX8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%AE%9E%E6%8B%8D",
-    "heat": "31万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "考研政治大题抄材料拿分技巧",
-    "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%A4%A7%E9%A2%98%E6%8A%84%E6%9D%90%E6%96%99%E6%8B%BF%E5%88%86%E6%8A%80%E5%B7%A7",
-    "heat": ""
-   },
-   {
-    "t": "AI治理面临哪些挑战",
-    "url": "https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98",
-    "heat": ""
-   },
-   {
-    "t": "THE ONE vs FURIA 新加坡Major",
-    "url": "https://search.bilibili.com/all?keyword=THE%20ONE%20vs%20FURIA%20%E6%96%B0%E5%8A%A0%E5%9D%A1Major",
-    "heat": ""
-   },
-   {
-    "t": "榨菜有了世界通用名称",
-    "url": "https://search.bilibili.com/all?keyword=%E6%A6%A8%E8%8F%9C%E6%9C%89%E4%BA%86%E4%B8%96%E7%95%8C%E9%80%9A%E7%94%A8%E5%90%8D%E7%A7%B0",
-    "heat": ""
-   },
-   {
-    "t": "无人作战体系下的昂贵兵器还有用吗",
-    "url": "https://search.bilibili.com/all?keyword=%E6%97%A0%E4%BA%BA%E4%BD%9C%E6%88%98%E4%BD%93%E7%B3%BB%E4%B8%8B%E7%9A%84%E6%98%82%E8%B4%B5%E5%85%B5%E5%99%A8%E8%BF%98%E6%9C%89%E7%94%A8%E5%90%97",
-    "heat": ""
-   },
-   {
-    "t": "吃完饭就困是血糖问题吗",
-    "url": "https://search.bilibili.com/all?keyword=%E5%90%83%E5%AE%8C%E9%A5%AD%E5%B0%B1%E5%9B%B0%E6%98%AF%E8%A1%80%E7%B3%96%E9%97%AE%E9%A2%98%E5%90%97",
-    "heat": ""
-   },
-   {
-    "t": "UP主深度解读经济工作会议",
-    "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%B7%B1%E5%BA%A6%E8%A7%A3%E8%AF%BB%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
-    "heat": ""
-   },
-   {
-    "t": "汪苏泷喊Bin世一上",
-    "url": "https://search.bilibili.com/all?keyword=%E6%B1%AA%E8%8B%8F%E6%B3%B7%E5%96%8ABin%E4%B8%96%E4%B8%80%E4%B8%8A",
-    "heat": ""
-   },
-   {
-    "t": "假如游乐王子说广西方言",
-    "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B8%B8%E4%B9%90%E7%8E%8B%E5%AD%90%E8%AF%B4%E5%B9%BF%E8%A5%BF%E6%96%B9%E8%A8%80",
-    "heat": ""
-   },
-   {
-    "t": "塞尔维亚爆炸致700多人受伤",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E8%87%B4700%E5%A4%9A%E4%BA%BA%E5%8F%97%E4%BC%A4",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "两个超大规模 中国经济里的世界机遇",
-    "url": "https://m.baidu.com/s?word=%E4%B8%A4%E4%B8%AA%E8%B6%85%E5%A4%A7%E8%A7%84%E6%A8%A1+%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%87%8C%E7%9A%84%E4%B8%96%E7%95%8C%E6%9C%BA%E9%81%87&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "塞尔维亚爆炸：14名中国公民留院治疗",
-    "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%EF%BC%9A14%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%95%99%E9%99%A2%E6%B2%BB%E7%96%97&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "打虎！卢小青被查",
-    "url": "https://m.baidu.com/s?word=%E6%89%93%E8%99%8E%EF%BC%81%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "关于对外开放 有个新提法",
-    "url": "https://m.baidu.com/s?word=%E5%85%B3%E4%BA%8E%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE+%E6%9C%89%E4%B8%AA%E6%96%B0%E6%8F%90%E6%B3%95&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "于公于私于情于理都不该堵",
-    "url": "https://m.baidu.com/s?word=%E4%BA%8E%E5%85%AC%E4%BA%8E%E7%A7%81%E4%BA%8E%E6%83%85%E4%BA%8E%E7%90%86%E9%83%BD%E4%B8%8D%E8%AF%A5%E5%A0%B5&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "00后“最快女教师”：没考虑辞职",
-    "url": "https://m.baidu.com/s?word=00%E5%90%8E%E2%80%9C%E6%9C%80%E5%BF%AB%E5%A5%B3%E6%95%99%E5%B8%88%E2%80%9D%EF%BC%9A%E6%B2%A1%E8%80%83%E8%99%91%E8%BE%9E%E8%81%8C&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "梁咏琪11岁女儿身高已超1米7",
-    "url": "https://m.baidu.com/s?word=%E6%A2%81%E5%92%8F%E7%90%AA11%E5%B2%81%E5%A5%B3%E5%84%BF%E8%BA%AB%E9%AB%98%E5%B7%B2%E8%B6%851%E7%B1%B37&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "塞尔维亚军工厂爆炸已致超1000人受伤",
-    "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E5%B7%B2%E8%87%B4%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "鱼生 肝吸虫",
-    "url": "https://m.baidu.com/s?word=%E9%B1%BC%E7%94%9F+%E8%82%9D%E5%90%B8%E8%99%AB&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "飞行员签完你的签你的",
-    "url": "https://m.baidu.com/s?word=%E9%A3%9E%E8%A1%8C%E5%91%98%E7%AD%BE%E5%AE%8C%E4%BD%A0%E7%9A%84%E7%AD%BE%E4%BD%A0%E7%9A%84&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
