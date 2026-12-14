@@ -1,15 +1,65 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
  "date": "2026-12-13",
- "updated": "18:18",
+ "updated": "18:59",
  "items": [
+  {
+   "t": "家里的生态系统",
+   "url": "https://www.solidot.org/story?sid=86155",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-13T23:29:49+08:00",
+   "sum": "人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫及其他生物。在排名前十的物种中，有 5 种昆虫、4 种蜘蛛和 1 种蜈蚣。亚洲瓢虫（Harmonia axyridis）位居榜首，这是一种带斑点的小型昆虫，常在冬季寻找室内避寒。数据来自名为“永不独居”（Never Home Alone）的社区科学项目，项目邀请志愿者提交室内野生动植物观测记录至 iNaturalist 平台。iNaturalist 是一个在 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "[298]游戏回_TGA春晚看爽了吗",
+   "url": "https://www.gcores.com/radios/223497",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-13T23:29:12+08:00",
+   "sum": "摘要： 围绕TGA颁奖结果与游戏资讯展开研讨，重点复盘了TGA各奖项争议、独立游戏评选逻辑及播片环节表现。 热场新闻 1、《流浪地球3》首页片段 2、腾讯将会向育碧追加投资 3、《酒鬼女神的酒诡》销量爆火，能不能复制 重点内容： 聊聊TGA 2026奖项、新的预告",
+   "img": "data/img/2026-12-13_01.jpeg",
+   "comment": ""
+  },
+  {
+   "t": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事",
+   "url": "https://www.gcores.com/radios/223161",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-13T23:00:00+08:00",
+   "sum": "本期时间轴制作：天行 本期节目将是《影之刃零》系列故事节目的收尾。 之前几期节目我们聊的都是这个江湖的骨架，这次我们来聊聊这个世界的灵魂——那些身处局中的人与情。",
+   "img": "data/img/2026-12-13_02.jpg",
+   "comment": ""
+  },
+  {
+   "t": "OpenAI 发布扩展黎曼猜想证明",
+   "url": "https://www.solidot.org/story?sid=86154",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-13T20:56:10+08:00",
+   "sum": "OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在三周前公布了黎曼猜想的证明，但其结果晦涩难懂，相比下 OpenAI 的结果则简单易懂多了。OpenAI 的扩展黎曼猜想证明是基于张量理论（tensor theory），与 Anthropic 的方法存在显著差异。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "今年TGA有哪些值得关注的全新游戏？【视频播客音频版】",
+   "url": "https://www.gcores.com/radios/223479",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-13T19:00:00+08:00",
+   "sum": "欢迎回到“核电波”！看完今年的TGA，来聊聊那些将在明年和后年发售的大作。 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma",
+   "img": "data/img/2026-12-13_04.jpg",
+   "comment": ""
+  },
   {
    "t": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
    "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
    "src": "BBC中文",
    "cat": "世界",
-   "ts": "2026-12-13T18:17:33+08:00",
+   "ts": "2026-12-13T18:23:03+08:00",
    "sum": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
-   "img": "data/img/2026-12-13_00.jpg",
+   "img": "data/img/2026-12-13_05.jpg",
    "comment": ""
   },
   {
@@ -19,7 +69,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "cat": "生活",
    "ts": "2026-12-13T18:07:17+08:00",
    "sum": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
-   "img": "data/img/2026-12-13_01.jpg",
+   "img": "data/img/2026-12-13_06.jpg",
    "comment": ""
   },
   {
@@ -259,7 +309,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "cat": "游戏",
    "ts": "2026-12-13T16:30:00+08:00",
    "sum": "主播：蛋挞、小朱、野人 如题，趁热聊一聊，普通玩家视角，想听专业解读可以顺手换台～ 后期：蛋挞",
-   "img": "data/img/2026-12-13_25.jpg",
+   "img": "data/img/2026-12-13_30.jpg",
    "comment": ""
   },
   {
@@ -279,7 +329,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "cat": "世界",
    "ts": "2026-12-13T13:02:29+08:00",
    "sum": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
-   "img": "data/img/2026-12-13_27.jpg",
+   "img": "data/img/2026-12-13_32.jpg",
    "comment": ""
   },
   {
@@ -289,7 +339,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "cat": "世界",
    "ts": "2026-12-13T11:35:22+08:00",
    "sum": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
-   "img": "data/img/2026-12-13_28.jpg",
+   "img": "data/img/2026-12-13_33.jpg",
    "comment": ""
   },
   {
@@ -299,7 +349,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "cat": "世界",
    "ts": "2026-12-13T11:08:13+08:00",
    "sum": "中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。",
-   "img": "data/img/2026-12-13_29.jpg",
+   "img": "data/img/2026-12-13_34.jpg",
    "comment": ""
   },
   {
@@ -342,163 +392,5 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-13"]={
    "img": "",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "奥迪A4L跌到19.5万",
-    "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
-    "heat": "144万"
-   },
-   {
-    "t": "仅3C认证的充电宝或不能登机",
-    "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA",
-    "heat": "88万"
-   },
-   {
-    "t": "多项举措推动经济持续向新向优向好",
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD",
-    "heat": "73万"
-   },
-   {
-    "t": "邓亚萍谈王楚钦3比4雨果",
-    "url": "https://s.weibo.com/weibo?q=%E9%82%93%E4%BA%9A%E8%90%8D%E8%B0%88%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C",
-    "heat": "42万"
-   },
-   {
-    "t": "国家公祭日南京地铁有1站只过不停",
-    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C",
-    "heat": "30万"
-   },
-   {
-    "t": "友且仅友",
-    "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B",
-    "heat": "29万"
-   },
-   {
-    "t": "日右翼围攻我驻日使馆国家公祭日帖文",
-    "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E6%88%91%E9%A9%BB%E6%97%A5%E4%BD%BF%E9%A6%86%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%B8%96%E6%96%87",
-    "heat": "25万"
-   },
-   {
-    "t": "后会友期",
-    "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
-    "heat": "25万"
-   },
-   {
-    "t": "徐直军称华为终端或遇困难",
-    "url": "https://s.weibo.com/weibo?q=%E5%BE%90%E7%9B%B4%E5%86%9B%E7%A7%B0%E5%8D%8E%E4%B8%BA%E7%BB%88%E7%AB%AF%E6%88%96%E9%81%87%E5%9B%B0%E9%9A%BE",
-    "heat": "25万"
-   },
-   {
-    "t": "李在镕长女入职谷歌",
-    "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%9C%A8%E9%95%95%E9%95%BF%E5%A5%B3%E5%85%A5%E8%81%8C%E8%B0%B7%E6%AD%8C",
-    "heat": "25万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "南京大屠杀死难者国家公祭日",
-    "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5",
-    "heat": ""
-   },
-   {
-    "t": "AI证明黎曼猜想的一题多解",
-    "url": "https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E7%9A%84%E4%B8%80%E9%A2%98%E5%A4%9A%E8%A7%A3",
-    "heat": ""
-   },
-   {
-    "t": "G2战胜THE ONE 新加坡major",
-    "url": "https://search.bilibili.com/all?keyword=G2%E6%88%98%E8%83%9CTHE%20ONE%20%E6%96%B0%E5%8A%A0%E5%9D%A1major",
-    "heat": ""
-   },
-   {
-    "t": "AI能否带来基础科学的全新范式",
-    "url": "https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%90%A6%E5%B8%A6%E6%9D%A5%E5%9F%BA%E7%A1%80%E7%A7%91%E5%AD%A6%E7%9A%84%E5%85%A8%E6%96%B0%E8%8C%83%E5%BC%8F",
-    "heat": ""
-   },
-   {
-    "t": "随机抽盒3D热梗文物",
-    "url": "https://search.bilibili.com/all?keyword=%E9%9A%8F%E6%9C%BA%E6%8A%BD%E7%9B%923D%E7%83%AD%E6%A2%97%E6%96%87%E7%89%A9",
-    "heat": ""
-   },
-   {
-    "t": "GPT6.3 Astra游戏开发实测",
-    "url": "https://search.bilibili.com/all?keyword=GPT6.3%20Astra%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E5%AE%9E%E6%B5%8B",
-    "heat": ""
-   },
-   {
-    "t": "塞尔维亚UP主解读塞军工厂事故",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AUP%E4%B8%BB%E8%A7%A3%E8%AF%BB%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E4%BA%8B%E6%95%85",
-    "heat": ""
-   },
-   {
-    "t": "UP主手搓3D珠海航展",
-    "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%89%8B%E6%90%933D%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
-    "heat": ""
-   },
-   {
-    "t": "未来科技将重塑怎样的生活",
-    "url": "https://search.bilibili.com/all?keyword=%E6%9C%AA%E6%9D%A5%E7%A7%91%E6%8A%80%E5%B0%86%E9%87%8D%E5%A1%91%E6%80%8E%E6%A0%B7%E7%9A%84%E7%94%9F%E6%B4%BB",
-    "heat": ""
-   },
-   {
-    "t": "国产太阳能无人机堪比伪卫星",
-    "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%A4%AA%E9%98%B3%E8%83%BD%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%A0%AA%E6%AF%94%E4%BC%AA%E5%8D%AB%E6%98%9F",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "习近平离京赴迈阿密出席G20峰会",
-    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "南京大屠杀照片震动欧美",
-    "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "特朗普：将为G20与会政要举行晚宴",
-    "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "G20峰会看点前瞻",
-    "url": "https://m.baidu.com/s?word=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "罕见暴雪预警！多条铁路停运景区闭园",
-    "url": "https://m.baidu.com/s?word=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“日本右翼围攻中使馆账号 作死！”",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“木头姐”再卖英伟达",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%9C%A8%E5%A4%B4%E5%A7%90%E2%80%9D%E5%86%8D%E5%8D%96%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "刘震云：网上我的视频99.9%都是假的",
-    "url": "https://m.baidu.com/s?word=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "女生旅游回国后拖鞋底藏了只寄居蟹",
-    "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%97%85%E6%B8%B8%E5%9B%9E%E5%9B%BD%E5%90%8E%E6%8B%96%E9%9E%8B%E5%BA%95%E8%97%8F%E4%BA%86%E5%8F%AA%E5%AF%84%E5%B1%85%E8%9F%B9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "一组数据看经济蓬勃新动能",
-    "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
