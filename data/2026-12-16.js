@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-16"]={
  "date": "2026-12-16",
- "updated": "11:33",
+ "updated": "10:45",
  "items": [
   {
    "t": "欧盟成员国同意启动自己的载人航天项目",
