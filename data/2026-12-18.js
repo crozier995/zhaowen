@@ -1,7 +1,377 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
  "date": "2026-12-18",
- "updated": "10:45",
+ "updated": "10:42",
  "items": [
+  {
+   "t": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+   "url": "https://www.solidot.org/story?sid=86209",
+   "src": "Solidot",
+   "cat": "游戏",
+   "ts": "2026-12-18T23:46:54+08:00",
+   "sum": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利用漏洞后，攻击者能导致设备崩溃，从而造成拒绝服务（DoS）；也可能以 root 权限执行任意代码，导致受影响设备被完全控制。安全情报公司 Censys 称，目前在线的 ASA 和 FTD 主机逾 13 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "苹果限制账号换区",
+   "url": "https://www.solidot.org/story?sid=86208",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T23:36:26+08:00",
+   "sum": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必须关联一个 +86 电话号码。验证码将发送至该号码。将国家或地区更改为中国大陆后，你必须等待 90 天才能再次更改你所在的地点。”",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "Linux Mint 27 释出",
+   "url": "https://www.solidot.org/story?sid=86207",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T23:22:47+08:00",
+   "sum": "代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+   "url": "https://www.ithome.com/1/044/341.htm",
+   "src": "IT之家",
+   "cat": "科技",
+   "ts": "2026-12-18T23:16:18+08:00",
+   "sum": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练， 各环节均基于昇腾 AI 基础软硬件平台完成 。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_03.jpg",
+   "comment": ""
+  },
+  {
+   "t": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+   "url": "https://www.ithome.com/1/044/340.htm",
+   "src": "IT之家",
+   "cat": "科技",
+   "ts": "2026-12-18T23:13:06+08:00",
+   "sum": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。 该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下： 90% …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
+   "url": "https://www.ithome.com/1/044/339.htm",
+   "src": "IT之家",
+   "cat": "科技",
+   "ts": "2026-12-18T23:12:55+08:00",
+   "sum": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。 据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本选择、全文搜索、页面编辑、内容标注、表单填写、电子签名以及扫描件 OCR 等功能。软件完全免费，不设订阅收费。 Darkline 支持 Apple Silicon 和英特尔处理器的 macOS 设备，Windows 提供 x64、ARM64 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_05.png",
+   "comment": ""
+  },
+  {
+   "t": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
+   "url": "https://www.ithome.com/1/044/338.htm",
+   "src": "IT之家",
+   "cat": "科技",
+   "ts": "2026-12-18T23:02:45+08:00",
+   "sum": "IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为 全球首款 量产搭载地平线星空 Starry ® 6P 舱驾融合芯片与 咖咖虾 KKClaw ® 整车智能体操作系统的车型，号称将打造“中国首款整车智能体 SUV”。 IT之家从官方介绍获悉，地平线星空 6P 打破了传统的分立式架构， 可同时支持座舱数字 AI 与高阶辅助驾驶大模型的部署 。地平线首创城堡 (Fortress) 安全物理隔离架构，实现座舱 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132",
+   "url": "https://www.gcores.com/radios/223430",
+   "src": "机核",
+   "cat": "文化",
+   "ts": "2026-12-18T23:00:00+08:00",
+   "sum": "本期时间轴制作：佟和 看的作品多了，经常会有“逆风而行”的时候。大家喜欢的作品自己不喜欢，或者自己喜欢的作品评分并不高的，今天我们就想聊聊这个。同时也推荐了最近看的一些书影音作品，包括《名画无感太正常：艺术另一面》《流人》《青春共体》和《黑牢城》等。",
+   "img": "data/img/2026-12-18_07.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《007》新作正式公开，继续由IOI开发并发行",
+   "url": "https://www.gcores.com/articles/223737",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T22:59:38+08:00",
+   "sum": "《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
+   "img": "data/img/2026-12-18_08.jpg",
+   "comment": ""
+  },
+  {
+   "t": "从小给魔兽充点卡月卡终于轮到魔兽送我典藏版了",
+   "url": "https://www.gcores.com/videos/223717",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T22:22:21+08:00",
+   "sum": "大家好，机核旗下新账号【核意味HYW】就这样跟大家见面了……这是一个围绕着游戏与生活进行视频更新的账号，也许会有人好奇“在游戏媒体上班”是什么感觉？这个账号会尽量记录，呈现这种生活和乐趣，希望你点个关注，只要不出长差会保证至少周更……",
+   "img": "data/img/2026-12-18_09.png",
+   "comment": ""
+  },
+  {
+   "t": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+   "url": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T22:21:44+08:00",
+   "sum": "戏还得靠「懂人」来拍 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《塞尔达传说》大电影直面会将于12月22日举行",
+   "url": "https://www.gcores.com/articles/223735",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T22:17:42+08:00",
+   "sum": "任天堂于今日宣布，《塞尔达传说》真人电影专场直面会将于 北京时间2026年12月22日22时 举行，届时将首次公开影片画面。官方此前确认电影无副标题，具体原因“在观看电影后就能明白”。",
+   "img": "data/img/2026-12-18_11.jpg",
+   "comment": ""
+  },
+  {
+   "t": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+   "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-18T22:11:09+08:00",
+   "sum": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
+   "img": "data/img/2026-12-18_12.jpg",
+   "comment": ""
+  },
+  {
+   "t": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+   "url": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T21:57:09+08:00",
+   "sum": "地平线并不只想做汽车智驾。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+   "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-18T21:06:20+08:00",
+   "sum": "美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。",
+   "img": "data/img/2026-12-18_14.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《冰汽时代 2》终章「激流」现已正式推出",
+   "url": "https://www.gcores.com/articles/223733",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T20:46:51+08:00",
+   "sum": "《冰汽时代2》的第三个，也是最后一个DLC——「激流」现已登陆PC、PlayStation 5 和 Xbox Series X｜S 平台。 在泰坦上度过漫长岁月后，你的民众终于抵达特斯拉山谷，拼尽一切寻找深埋于冰层之下的答案。在这个史诗般的全新剧情场景中，城市将围绕特斯拉能量塔而建，而你的抉择也将引向截然不同的结局。 <内嵌内容，请前往机核查看> 如何驾驭全新的电力基础设施，将是玩家面临的核心挑战。你需要建造发电厂、风力涡轮机和蓄电池枢纽，架设以铜线导电的特斯拉输电塔，还要学会驾驭致命的白幕，将风暴中蕴藏的巨大能量转化为电能并储存起来。深入山谷地下，你将发现冰封的废墟、特斯拉遗弃的实验，还有一 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_15.webp",
+   "comment": ""
+  },
+  {
+   "t": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+   "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T20:16:11+08:00",
+   "sum": "在 Agent 时代守护人的意义 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "墙上的画与脚下的路｜机事本12.12-12.18",
+   "url": "https://www.gcores.com/articles/223727",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T19:16:53+08:00",
+   "sum": "【机事本】是机核文章区的栏目，每周五更新。每周五下班之前，我们会收集几位编辑的“小作文”，题材随意，立意自选，栏目名取自Windows系统自带的最轻便的文本编辑器，代表“轻便与畅快”。 本周出场人物：Jerry，柏亚舟，搞搞 Jerry：墙上的画 我最近搬家了。 终于还是搬到了离公司近一点的地方。告别了每天两个半小时的通勤之后，我一度兴奋得每天走路上下班。直到充分感受到北京的寒风有多不解风情（明明是“寒风”怎么能不解“风”情呢...），这种“报复性通勤”才作罢。 我很久没有自己搬出来住了。大学的时候住的是宿舍，留学的时候租的是房东准备好的房子。于是这次搬新家，就带来了一个新的乐趣——布置房间。 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_17.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《2026年中国游戏产业报告》正式发布",
+   "url": "https://www.gcores.com/articles/223728",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T19:13:08+08:00",
+   "sum": "12月18日，由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办，中国音像与数字出版协会游戏出版工作委员会、中国音像与数字出版协会游戏产业研究专家委员会、中共上海市徐汇区委宣传部、上海市徐汇区文化和旅游局、上海西岸开发（集团）有限公司承办的2026年度中国游戏产业年会大会在上海市徐汇区西岸国际会展中心举办。中国音像与数字出版协会游戏出版工作委员会主任委员敖然在大会上正式对外发布《2026年中国游戏产业报告》，并对报告进行详细解读。 中国音像与数字出版协会游戏出版工作委员会主任委员 敖然 内容全文如下： 女士们、先生们： 根据大会日程安排，由我代表中国音 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_18.webp",
+   "comment": ""
+  },
+  {
+   "t": "【会员抽奖】手绘治愈平台解谜《公主猫物语》Steam冬促迎来史低",
+   "url": "https://www.gcores.com/articles/223726",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T19:13:00+08:00",
+   "sum": "由 Why Knot Studio 与 Red Dunes Games 联合开发、Red Dunes Games 发行的手绘独立游戏《公主猫物语》（Princess of the Water Lilies）现已参与 Steam 冬季大促，游戏迎来历史最低折扣，限时 30% 优惠，原价 58 元，折后售价 40.6 元，促销活动持续至 1 月 5 日，同时游戏免费 Demo 可供玩家下载试玩。 <内嵌内容，请前往机核查看> 【Steam链接： https://store.steampowered.com/app/3102340 】 《公主猫物语》是一款手工绘制的 2D 平台解谜冒险作品，玩家将扮 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_19.webp",
+   "comment": ""
+  },
+  {
+   "t": "MINTROCKET公开“Dev Dive”年末视频，《潜水员戴夫》将推出官方模组支持",
+   "url": "https://www.gcores.com/articles/223725",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T18:23:54+08:00",
+   "sum": "韩国游戏公司MINTROCKET（CEO 黄载皓）通过官方YouTube频道公开“Dev Dive”年末视频，介绍了混合型海洋冒险游戏《潜水员戴夫》的官方模组支持计划，以及工作室新作的开发进展。 “Dev Dive”是由CEO黄载皓亲自主持的工作室近况视频。在本期年末视频中，他回顾了意义非凡的一年：今年8月，《潜水员戴夫》全球累计销量突破1000万份，成为首款达成这一里程碑的韩国单机游戏；6月推出的剧情扩展DLC《丛林》也广受好评。他也借此向玩家们表达了感谢。 与此同时，MINTROCKET公布了模组（Mod）支持计划，让玩家可以亲手制作内容。通过模组，玩家能够为游戏添加新的角色、剧情和功能， …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_20.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
+   "url": "https://www.gcores.com/articles/223724",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T18:16:26+08:00",
+   "sum": "Steam冬季特卖现已开启，活动将持续至 2027年1月4日 。Team17、Daedalic Entertainment、astragon Entertainment、Curveball Games、Rockfish 等多家发行商与开发团队携旗下作品参与促销，涵盖合作游戏、动作冒险、生存、策略及模拟经营等多种类型。 本次特卖中，《逃脱者2》《Police Simulator: Patrol Officers》《永恒空间》和《The Wanderer》均优惠90%；《一起开火车！》优惠85%，《永恒空间 2》优惠80%。以下折扣均指 优惠比例 ，并非折后价格。 Team17：合作、冒险与战术射 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_21.webp",
+   "comment": ""
+  },
+  {
+   "t": "给汽车智驾开会员，为什么让人这么别扭？",
+   "url": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T18:03:36+08:00",
+   "sum": "欢迎来到大订阅时代 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+   "url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T18:03:05+08:00",
+   "sum": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "模拟游戏发行商astragon旗下多款模拟游戏参与Steam冬季特卖",
+   "url": "https://www.gcores.com/articles/223722",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T18:02:17+08:00",
+   "sum": "Steam冬季特卖现已开启，并将持续至2027年1月4日。活动期间，玩家可优惠购买 astragon Entertainment 旗下多款模拟游戏。无论是想挑选一份游戏礼物，还是准备在新年开启一段新旅程，都可以趁此机会看看有没有心仪之作。祝大家节日愉快！ 本次参与特卖的游戏及折扣如下： 《巴士模拟器27》 游戏本体：5折 季票：9折 Year 1 Edition：7折 Deluxe Pack：8折 Mercedes-Benz Intouro：8折 《建筑模拟器》 游戏本体：3折 Gold Edition：3折 Airfield Expansion：5折 Spaceport Expansion： …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_24.webp",
+   "comment": ""
+  },
+  {
+   "t": "特别好评一战生存恐怖《战壕惊魂：导演剪辑版》现已登陆更多平台",
+   "url": "https://www.gcores.com/articles/223716",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-18T17:56:07+08:00",
+   "sum": "Team17 与 Catchweight Studio 宣布，《战壕惊魂：导演剪辑版》现已登陆 Xbox Series X|S、Xbox One、PlayStation 5、PlayStation 4、Nintendo Switch、GOG 和 Epic Games Store。Steam版也同步推出 v2.2 更新，现已与其他平台版本保持一致。 本次 v2.2 更新不包含新功能，重点是修复问题并改善各平台的运行表现。开发者对主机版本进行了全面优化，以实现稳定的60帧运行；PC版也获得了性能提升，包括 Steam 版本在内。各平台的读取时间同样大幅缩短。 “导演剪辑版”新增了专为考验资深玩家而 …（截断，全文见原文）",
+   "img": "data/img/2026-12-18_25.jpg",
+   "comment": ""
+  },
+  {
+   "t": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-18T16:45:45+08:00",
+   "sum": "美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。",
+   "img": "data/img/2026-12-18_26.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+   "url": "https://www.solidot.org/story?sid=86206",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T16:35:43+08:00",
+   "sum": "Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
+   "url": "https://www.solidot.org/story?sid=86205",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T16:05:09+08:00",
+   "sum": "大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。该问题影响运行 Windows 11 24H2 及更高版本的设备。微软表示，受影响设备可以首先尝试通过 Windows Update 自动修复。如果无法通过自动修复解决问题，用户可能需要重新安装 Windows。微软表示它计划在未来的更新中修复该问题，但未给出具体时间表。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+   "url": "https://www.solidot.org/story?sid=86204",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T15:51:10+08:00",
+   "sum": "在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。由于英伟达芯片价格昂贵且供不应求，此类盗窃案频繁发生，警方为此成立了一个专门的工作组 Inland Empire Cargo Theft Task Force。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
+   "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-18T15:45:32+08:00",
+   "sum": "英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。",
+   "img": "data/img/2026-12-18_30.jpg",
+   "comment": ""
+  },
+  {
+   "t": "美國國會通過法案禁售中國汽車至2042年",
+   "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-18T15:24:24+08:00",
+   "sum": "美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。",
+   "img": "data/img/2026-12-18_31.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Google 开始限制向非登陆用户展示搜索结果",
+   "url": "https://www.solidot.org/story?sid=86202",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T14:42:20+08:00",
+   "sum": "Google 开始对未登陆的桌面用户限制展示搜索结果，未登陆用户只能查看搜索结果的前三页，如果想要查看更多结果则需要登陆以验证是不是人类。此举被认为是遏制 Web 抓取行为。Google 的限制针对的是搜索结果的页数，而不是搜索结果数，直接点击第四页就会弹出登陆要求。无论是隐私模式还是访客模式，以及无论是 Chrome 还是 Mozilla Firefox，该限制都会触发。目前该限制只对桌面端启用，移动端尚未受影响。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "英国手语新增 100 个 AI 相关词汇",
+   "url": "https://www.solidot.org/story?sid=86201",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-18T14:04:08+08:00",
+   "sum": "英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。新增词汇有助于聋人群体参与探讨 AI 及其相关风险，更充分参与相关讨论。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "男子从电竞酒店盗窃逾 70 根内存条",
+   "url": "https://www.solidot.org/story?sid=86200",
+   "src": "Solidot",
+   "cat": "游戏",
+   "ts": "2026-12-18T13:54:23+08:00",
+   "sum": "湖北宜城警方破获了一起盗窃电竞酒店电脑内存条案件。因为 AI 热导致内存短缺，目前市场上内存价格几乎称得上天价。报道称，宜城市公安局龙头派出所接到辖区某电竞酒店负责人报警，称店内多台电脑内存条被盗。接警后，民警立即赶赴现场核查。通过调取酒店后台记录，民警发现自 10 月 18 日起，这家电竞酒店多台电脑陆续出现异常。嫌疑人作案手段隐蔽，每次只拆下一根内存条，电脑仍能正常开机使用，导致其盗窃行为长期未被察觉。直至后台发出异常预警，电竞酒店才发现共有 44 台电脑的内存条被盗。办案民警随即梳理线索，发现一名男子多次在酒店开房入住，形迹可疑。经进一步追踪比对，民警迅速锁定嫌疑人信息。警方果断出击，将 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "2026 年度单词：AI 时代，我们更需要「能动性」",
+   "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T11:07:10+08:00",
+   "sum": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+   "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-18T11:00:11+08:00",
+   "sum": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
   {
    "t": "工信部：我国生物制造产业总规模突破 1.25 万亿元，生物发酵总产能占全球 70% 以上",
    "url": "https://www.ithome.com/1/043/887.htm",
@@ -20,16 +390,6 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
    "ts": "2026-12-18T10:31:50+08:00",
    "sum": "IT之家 12 月 18 日消息，@小米智能生态 官微宣布，小米蓝牙音箱新增“摩卡红”配色。其采用精致红色机身，香槟金镶边，强调复古高级质感。此外，其拥有 50W 功率、3D 幻彩灯光、哈曼调音加持，到手价 599 元。 京东 小米蓝牙音箱 Pro 摩卡红 599 元 直达链接 IT之家汇总该音箱主要配置信息如下： 该音箱提供 50W 功率，内置 15W 高音单元和 35W 低音单元，同时拥有哈曼卡顿专业调音。音箱内置 5200mAh 电池，可提供至高 26 小时的续航。 该音箱还支持 IP67 防水评级，经过哈曼 AudioEFX 音频软件专业调音，具备低音增强模式，还支持 2 台立体声组合 …（截断，全文见原文）",
    "img": "data/img/2026-12-18_01.png",
-   "comment": ""
-  },
-  {
-   "t": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-   "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
-   "src": "BBC中文",
-   "cat": "世界",
-   "ts": "2026-12-18T10:31:07+08:00",
-   "sum": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
-   "img": "data/img/2026-12-18_02.jpg",
    "comment": ""
   },
   {
@@ -289,7 +649,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
    "cat": "世界",
    "ts": "2026-12-18T09:21:24+08:00",
    "sum": "中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。",
-   "img": "data/img/2026-12-18_28.png",
+   "img": "data/img/2026-12-18_64.png",
    "comment": ""
   },
   {
@@ -362,163 +722,5 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
    "img": "",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "美国会压倒性推翻特朗普否决",
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E4%BC%9A%E5%8E%8B%E5%80%92%E6%80%A7%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3",
-    "heat": "108万"
-   },
-   {
-    "t": "上海女子买54元彩票中1717万大奖",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96",
-    "heat": "76万"
-   },
-   {
-    "t": "塑造合作共赢新格局",
-    "url": "https://s.weibo.com/weibo?q=%E5%A1%91%E9%80%A0%E5%90%88%E4%BD%9C%E5%85%B1%E8%B5%A2%E6%96%B0%E6%A0%BC%E5%B1%80",
-    "heat": "76万"
-   },
-   {
-    "t": "剖腹产签字时在同意书上多写一句",
-    "url": "https://s.weibo.com/weibo?q=%E5%89%96%E8%85%B9%E4%BA%A7%E7%AD%BE%E5%AD%97%E6%97%B6%E5%9C%A8%E5%90%8C%E6%84%8F%E4%B9%A6%E4%B8%8A%E5%A4%9A%E5%86%99%E4%B8%80%E5%8F%A5",
-    "heat": "75万"
-   },
-   {
-    "t": "羊年春晚主题不飙生僻字",
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%8D%E9%A3%99%E7%94%9F%E5%83%BB%E5%AD%97",
-    "heat": "75万"
-   },
-   {
-    "t": "复联5退票率",
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E9%80%80%E7%A5%A8%E7%8E%87",
-    "heat": "74万"
-   },
-   {
-    "t": "智驾免费将成历史",
-    "url": "https://s.weibo.com/weibo?q=%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2",
-    "heat": "74万"
-   },
-   {
-    "t": "凌杀S12K无法选择",
-    "url": "https://s.weibo.com/weibo?q=%E5%87%8C%E6%9D%80S12K%E6%97%A0%E6%B3%95%E9%80%89%E6%8B%A9",
-    "heat": "73万"
-   },
-   {
-    "t": "暮光之城",
-    "url": "https://s.weibo.com/weibo?q=%E6%9A%AE%E5%85%89%E4%B9%8B%E5%9F%8E",
-    "heat": "72万"
-   },
-   {
-    "t": "LGD老板白小纯",
-    "url": "https://s.weibo.com/weibo?q=LGD%E8%80%81%E6%9D%BF%E7%99%BD%E5%B0%8F%E7%BA%AF",
-    "heat": "72万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "羊年春晚吉祥物发布",
-    "url": "https://search.bilibili.com/all?keyword=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9%E5%8F%91%E5%B8%83",
-    "heat": ""
-   },
-   {
-    "t": "海南自贸港全岛封关运作一年",
-    "url": "https://search.bilibili.com/all?keyword=%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%85%A8%E5%B2%9B%E5%B0%81%E5%85%B3%E8%BF%90%E4%BD%9C%E4%B8%80%E5%B9%B4",
-    "heat": ""
-   },
-   {
-    "t": "​2027NBA中国赛正式定档",
-    "url": "https://search.bilibili.com/all?keyword=%E2%80%8B2027NBA%E4%B8%AD%E5%9B%BD%E8%B5%9B%E6%AD%A3%E5%BC%8F%E5%AE%9A%E6%A1%A3",
-    "heat": ""
-   },
-   {
-    "t": "吴宜泽锁定2026年度世界第一",
-    "url": "https://search.bilibili.com/all?keyword=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%94%81%E5%AE%9A2026%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80",
-    "heat": ""
-   },
-   {
-    "t": "掘金快船重磅交易谁获利了",
-    "url": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86",
-    "heat": ""
-   },
-   {
-    "t": "沈腾 我是钢铁侠我摊牌啦",
-    "url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%20%E6%88%91%E6%98%AF%E9%92%A2%E9%93%81%E4%BE%A0%E6%88%91%E6%91%8A%E7%89%8C%E5%95%A6",
-    "heat": ""
-   },
-   {
-    "t": "从HLE视角看Knight发条的压迫感",
-    "url": "https://search.bilibili.com/all?keyword=%E4%BB%8EHLE%E8%A7%86%E8%A7%92%E7%9C%8BKnight%E5%8F%91%E6%9D%A1%E7%9A%84%E5%8E%8B%E8%BF%AB%E6%84%9F",
-    "heat": ""
-   },
-   {
-    "t": "复联5真实影评",
-    "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9C%9F%E5%AE%9E%E5%BD%B1%E8%AF%84",
-    "heat": ""
-   },
-   {
-    "t": "毁灭博士 为什么你要骗我",
-    "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%20%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E8%A6%81%E9%AA%97%E6%88%91",
-    "heat": ""
-   },
-   {
-    "t": "AI读取大脑能否成为现实",
-    "url": "https://search.bilibili.com/all?keyword=AI%E8%AF%BB%E5%8F%96%E5%A4%A7%E8%84%91%E8%83%BD%E5%90%A6%E6%88%90%E4%B8%BA%E7%8E%B0%E5%AE%9E",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "2026年中美元首互动的重要时刻",
-    "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E4%BA%92%E5%8A%A8%E7%9A%84%E9%87%8D%E8%A6%81%E6%97%B6%E5%88%BB&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "定了！高中生军训14天、大学生军训21天",
-    "url": "https://m.baidu.com/s?word=%E5%AE%9A%E4%BA%86%EF%BC%81%E9%AB%98%E4%B8%AD%E7%94%9F%E5%86%9B%E8%AE%AD14%E5%A4%A9%E3%80%81%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD21%E5%A4%A9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "人民日报评“声称捐百万实为一毛”",
-    "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "“看不见的技术”如何赋能多领域",
-    "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%8A%80%E6%9C%AF%E2%80%9D%E5%A6%82%E4%BD%95%E8%B5%8B%E8%83%BD%E5%A4%9A%E9%A2%86%E5%9F%9F&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "男子多次开房 每次拆一根内存条",
-    "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E5%BC%80%E6%88%BF+%E6%AF%8F%E6%AC%A1%E6%8B%86%E4%B8%80%E6%A0%B9%E5%86%85%E5%AD%98%E6%9D%A1&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "手机出现这行字 马上拔卡",
-    "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "日本最害怕的事还是来了",
-    "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%9C%80%E5%AE%B3%E6%80%95%E7%9A%84%E4%BA%8B%E8%BF%98%E6%98%AF%E6%9D%A5%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "狗子去医院看病遇见狮子出尽洋相",
-    "url": "https://m.baidu.com/s?word=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "几十元手搓“保暖房”火了 太危险",
-    "url": "https://m.baidu.com/s?word=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "以色列间谍软件公司用AI攻破微信",
-    "url": "https://m.baidu.com/s?word=%E4%BB%A5%E8%89%B2%E5%88%97%E9%97%B4%E8%B0%8D%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%E7%94%A8AI%E6%94%BB%E7%A0%B4%E5%BE%AE%E4%BF%A1&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
