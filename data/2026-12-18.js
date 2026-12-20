@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
  "date": "2026-12-18",
- "updated": "10:42",
+ "updated": "10:24",
  "items": [
   {
    "t": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
@@ -88,7 +88,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-18"]={
    "src": "机核",
    "cat": "游戏",
    "ts": "2026-12-18T22:59:38+08:00",
-   "sum": "《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
+   "sum": "《007》游戏新作正式公开。据悉，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
    "img": "data/img/2026-12-18_08.jpg",
    "comment": ""
   },
