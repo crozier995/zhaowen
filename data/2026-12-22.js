@@ -1,7 +1,227 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
  "date": "2026-12-22",
- "updated": "12:17",
+ "updated": "11:40",
  "items": [
+  {
+   "t": "《塞尔达传说》大电影公布首个预告",
+   "url": "https://www.gcores.com/articles/223857",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T22:22:44+08:00",
+   "sum": "《塞尔达传说》大电影在专场直面会公布首个预告。《塞尔达传说》大电影由索尼影视发行，威斯·柏执导，德瑞克·康诺利和托马斯·诺林共同编剧，波·布莱格森、本杰明·伊凡·安斯沃思、乌利·拉图克夫、迪辰·拉克曼、伊冯娜·斯特拉霍夫斯基和山姆·尼尔主演。 <内嵌内容，请前往机核查看>",
+   "img": "data/img/2026-12-22_00.webp",
+   "comment": ""
+  },
+  {
+   "t": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+   "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-22T21:57:59+08:00",
+   "sum": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
+   "img": "data/img/2026-12-22_01.jpg",
+   "comment": ""
+  },
+  {
+   "t": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+   "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "商业",
+   "ts": "2026-12-22T20:13:36+08:00",
+   "sum": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《白色相簿2》视觉强化版正式公布，3月25日登陆Steam及NS",
+   "url": "https://www.gcores.com/articles/223851",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T19:00:38+08:00",
+   "sum": "据 Fami 通报道，AQUAPLUS 正式公布《白色相簿2》视觉强化版，定于2027年3月25日发售。本次的全新版本确认登陆 Nintendo Switch 和 PC 平台，同时还会推出内含多款物品的限定版。 《白色相簿2》视觉强化版加入了全新绘制的事件视觉图，也收录了此前在各媒介发表的广播剧CD和小说等内容。其中 Steam 版首次为《白色相簿2》带来多语言支持。除了日语，还确认支持英语、简体中文和繁体中文。 Fami 通周刊2027年1月7日与14日合并号将于2026年12月24日发售。届时杂志会用6页篇幅介绍这款游戏。专题内容包括故事、登场角色、新版本特点和限定版详情，同时刊登制作人下 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_03.webp",
+   "comment": ""
+  },
+  {
+   "t": "ShinyHunters 成员被控雇凶杀人",
+   "url": "https://www.solidot.org/story?sid=86232",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T18:26:34+08:00",
+   "sum": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，曾在 2023 年定罪，他当时承认过着双重生活，以 Umbreon 为名从事黑客活动，而明面上则担任着一家初创公司软件工程师，还是一家非营利安全研究组织的志愿者 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+   "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-22T18:01:37+08:00",
+   "sum": "Kimi：我斩杀我自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《无限机兵》角色人气对决开启，参与投票赢三重福利",
+   "url": "https://www.gcores.com/articles/223847",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T17:48:05+08:00",
+   "sum": "Steam全球好评率91%的后启示录ARPG《无限机兵》开启了“角色人气对决”投票活动。活动在发行商中电博亚旗下的杉果平台举办。游戏中的16位角色将以一对一单败淘汰的形式进行四轮对决，最终决出唯一的人气王。目前首轮8场比赛已全部开启投票，将持续至12月28日24:00。 活动链接： 点我进入 首轮开票，四轮对决一路打到1月11日 本次对决采用单败淘汰赛制，16位角色两两对决，历经16进8、8进4、半决赛、决赛四轮，共15场对局，1月11日24:00收官。眼下正在进行的首轮对决中，8组对决同时开票，投票窗口共八天。 参与方式并不复杂：进入活动专题页面，每个访客每日每场可为一位角色投出一票，当日未 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+   "url": "https://www.solidot.org/story?sid=86231",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T17:30:53+08:00",
+   "sum": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI 功能的选项。EFF Director of Open Access and Tech Community Engagement Roy Mir 表示 Just …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "很有风险，录音笔VOL.852",
+   "url": "https://www.gcores.com/radios/223844",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T17:00:00+08:00",
+   "sum": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+   "img": "data/img/2026-12-22_08.jpg",
+   "comment": ""
+  },
+  {
+   "t": "使用 Claude 的最好方法就是卸载 Claude",
+   "url": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-22T16:45:49+08:00",
+   "sum": "Anthropic 全公司上下最拟人的竟然是 Claude #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《星塔旅人》圣诞活动“雪夜对决·梦幻舞台的嫌疑人X”限时开启",
+   "url": "https://www.gcores.com/articles/223842",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T16:00:17+08:00",
+   "sum": "由悠星网络出品的俯视角轻·动作游戏《星塔旅人》于12月22日正式开启全新限时活动“雪夜对决·梦幻舞台的嫌疑人X”。当节日的灯火点亮长夜，来自神秘剧场的邀请也悄然送达，一场交织着星光与谜团的特别演出正式拉开帷幕。全新限定5星旅人【小禾（圣夜）】登场，「尖兵陷阵」迎来内容更新，多项体验优化与节日好礼同步上线，敬邀魔王大人与少女们共赴梦幻舞台，珍藏属于这个冬日的特别回忆！ 魔女们的邀请函悄然而至，魔王大人与身着节日盛装的少女们相聚于神秘的星塔剧场，却意外卷入一场发生在雪夜的“舞台凶杀案”。华丽的帷幕之下，错综复杂的线索接连浮现，藏身于受邀者之中的“凶手”究竟是谁？这一次，小禾能否像抓娃娃一般，将“真 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_10.jpg",
+   "comment": ""
+  },
+  {
+   "t": "《乌龙派出所～阿两的商店街物语～》公布最新情报，原作者秋本治老师亲自设计的原创角色登场",
+   "url": "https://www.gcores.com/articles/223841",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T15:47:42+08:00",
+   "sum": "集英社游戏宣布，在“JUMP FESTA 2027”的“JUMP STATION ONLINE”上，公开了《乌龙派出所》50周年纪念游戏作品《乌龙派出所～阿两的商店街物语～》的最新情报，其中包括由原作者秋本治老师亲自设计的原创角色将在游戏中登场等内容。 ■秋本治老师设计的原创角色“爱” 秋本治老师设计的原创角色“爱”，是受中川委托担任测试员的AI终端虚拟形象。作为阿两的新搭档，协助商店街建设！ ■ 自由建造原作中的经典设施！ 在《乌龙派出所～阿两的商店街物语～》中，玩家可以自由建造原作中熟悉的“龟之汤”“两津大明神社”等设施，甚至还能建造“乌龙派出所纪念馆”！ 让陷入危机的商店街重现繁荣，朝着 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_11.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+   "url": "https://www.solidot.org/story?sid=86230",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T15:47:32+08:00",
+   "sum": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器从事 torrenting 活动。原告们认为，Meta 除了直接侵权外还通过做种协助侵权，该公司理应承担相应的法律责任。原告递交法庭动议的当天，安娜的档案因某种 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
+   "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-22T15:36:28+08:00",
+   "sum": "該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。",
+   "img": "data/img/2026-12-22_13.jpg",
+   "comment": ""
+  },
+  {
+   "t": "Anthropic 对模型的安全限制引发广泛争议",
+   "url": "https://www.solidot.org/story?sid=86229",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T14:40:55+08:00",
+   "sum": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。过去几天，有人针对 Anthropic 提出了一个新的开放源代码许可证—— MIT + NO CLAUDE 或 MITNC-1.0，也就此不允许 Anthropic 使用相关代码。这种许可证主要是表达一种反对 Anthropic 的立场。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "2026TapTap聚光灯GameJam大奖名单公布",
+   "url": "https://www.gcores.com/articles/223835",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T14:38:48+08:00",
+   "sum": "2026年，独立游戏也许已应验了狄更斯笔下「这是最好的时代，也是最坏的时代」的箴言。 AI解放创造力的速度，比人们预想的还要快。过去一支配置齐全的团队，数月才能搭起来的骨架，现在可以由极小规模的创作者在短时间内完成。也让更多有梦想有才华，过去苦于现实阻碍的人，得以做出自己心目中的作品。 而与此同时，独立游戏面临的困难，在另一方面也愈发尖锐。前段时间，Valve宣布取消原定于2027年2月举办的Steam新品节，其中一部分原因便是游戏数量如今井喷式爆发，以至于曝光通道变得拥堵，让审核也变得愈发困难。 可以说，在「做游戏成为人们日常」的大环境里，独立游戏的价值锚点正悄然间发生偏移，也带动着整个行业 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_15.webp",
+   "comment": ""
+  },
+  {
+   "t": "OpenWrt 25.12.7 释出修复高危漏洞",
+   "url": "https://www.solidot.org/story?sid=86228",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T14:24:28+08:00",
+   "sum": "面向路由器的发行版项目 OpenWrt 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限执行命令。OpenWrt 的默认防火墙设置会阻止从 WAN 访问 uHTTPd，但任何能访问 LAN 或其它可连接至该 Web 界面的网络用户以 root 权限执行命令。开发者建议用户尽快更新。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "「我在派對上感到恐慌」：如何應對聖誕節社交焦慮",
+   "url": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-22T14:24:26+08:00",
+   "sum": "雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。",
+   "img": "data/img/2026-12-22_17.jpg",
+   "comment": ""
+  },
+  {
+   "t": "2026 年度汉字是“智”",
+   "url": "https://www.solidot.org/story?sid=86227",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T14:15:02+08:00",
+   "sum": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+   "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-22T13:08:47+08:00",
+   "sum": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-22T13:01:05+08:00",
+   "sum": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+   "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-22T12:23:25+08:00",
+   "sum": "這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。",
+   "img": "data/img/2026-12-22_21.jpg",
+   "comment": ""
+  },
   {
    "t": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力",
    "url": "https://www.ithome.com/1/045/549.htm",
@@ -223,16 +443,6 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "comment": ""
   },
   {
-   "t": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-   "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-   "src": "爱范儿",
-   "cat": "科技",
-   "ts": "2026-12-22T11:20:05+08:00",
-   "sum": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "img": "",
-   "comment": ""
-  },
-  {
    "t": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
    "url": "https://www.ithome.com/1/045/537.htm",
    "src": "IT之家",
@@ -249,7 +459,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "cat": "游戏",
    "ts": "2026-12-22T11:18:13+08:00",
    "sum": "宇峻奥汀旗下 MMORPG《天使之恋 Online 国际版》今（22）日迎来半周年，全新版本「时光梦境」火热登场，同时与台湾 IP《虎爷实习中》的联动合作也正式展开。守护神虎爷降临伊甸园大陆，邀请玩家协助完成「招财试炼」任务，兑换多款补给道具与联动表情符号。此外，随着全新版本开启，全新通行证与登入活动同步推出，圣诞系列活动也陆续登场，陪伴玩家欢度半周年与圣诞佳节。 时光梦境篇章正式登场 扑克城堡新副本同步开启 半周年改版「时光梦境」今日正式上线，玩家将穿梭在香甜的梦幻乐园，探索 8 张全新地图，为拯救被恶魔学园所控制的女神们而战。全新副本「扑克城堡」同步开启，主宰乐园的「命运三女神」与「恶魔学 …（截断，全文见原文）",
-   "img": "data/img/2026-12-22_24.webp",
+   "img": "data/img/2026-12-22_45.webp",
    "comment": ""
   },
   {
@@ -273,6 +483,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "comment": ""
   },
   {
+   "t": "游戏与注意力 02｜为什么玩家的注意力越来越稀缺？",
+   "url": "https://www.gcores.com/articles/223788",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-22T11:00:00+08:00",
+   "sum": "一、从通行证疲劳谈起 在上一篇文章中，我们讨论了不同商业模式下，游戏对于玩家注意力的不同需求，以及每日任务、通行证等设计是如何帮助游戏持续获取玩家的注意力，并逐渐改变玩家的娱乐习惯的。 但随着时间的推移，这些我们早已习以为常的设计，似乎也开始面临一些新的问题。 麦肯锡在2026年3月5日发布的文章《Gaming’s next growth era: Unlocking the value of attention》中，提到了一个非常有意思的现象——Battle Pass Fatigue（通行证疲劳）。部分玩家开始在社区中表达对于持续更新的游戏内容的疲劳，认为体验这些内容逐渐变得像是在完成一项工 …（截断，全文见原文）",
+   "img": "data/img/2026-12-22_48.jpg",
+   "comment": ""
+  },
+  {
    "t": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
    "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
    "src": "BBC中文",
@@ -289,7 +509,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "cat": "游戏",
    "ts": "2026-12-22T09:30:00+08:00",
    "sum": "双人联机卡牌肉鸽游戏 《友尽大冒险》 是一款将默契问答融入合作闯关的休闲 Roguelite 卡组构筑游戏。全新内容更新 「冬日闹翻天」现已上线 ， 所有已拥有游戏的玩家均可免费游玩 。游戏在 Steam 冬季特卖期间提供8折优惠，折后36.8元。游戏支持线上联机和本地联机，也可使用远程同乐功能。 <内嵌内容，请前往机核查看> Steam商店页面： https://store.steampowered.com/app/3572800 走进《友尽大冒险》的「冬日闹翻天」 打败魔王后，搭档骑士们再次踏上旅途，肃清各地残余的邪恶势力。本次更新将为主线冒险增添一个全新关卡，已拥有游戏的玩家可免费游玩。 …（截断，全文见原文）",
-   "img": "data/img/2026-12-22_28.jpg",
+   "img": "data/img/2026-12-22_50.jpg",
    "comment": ""
   },
   {
@@ -299,7 +519,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "cat": "游戏",
    "ts": "2026-12-22T09:25:00+08:00",
    "sum": "独立游戏开发者 Rozz Games 近日宣布将离开游戏行业。他表示，自己花了5年时间开发赛车游戏《SPGP Super Polygon Grand Prix》，但本周有人用 ChatGPT 做出了免费克隆版，并公开上传到 GitHub 。据他介绍，克隆者仅耗时20分钟，花费约11美元。 根据 Rozz Games 的说法，自己的游戏素材被生成式 AI 爱好者盗用，自己还遭到了“大量辱骂”。他透露称，克隆项目的作者曾发消息问他：“我用 ChatGPT 花20分钟就做出了同样的东西，你为什么还要为此花5年人生？”他表示，非常确定对方这么做就是为了气自己。从这个意义上说，对方确实达到了目的。 据悉 …（截断，全文见原文）",
-   "img": "data/img/2026-12-22_29.jpg",
+   "img": "data/img/2026-12-22_51.jpg",
    "comment": ""
   },
   {
@@ -309,7 +529,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "cat": "游戏",
    "ts": "2026-12-22T09:15:00+08:00",
    "sum": "Darktree Game工作室宣布，《拉莱耶的重生》将于2027年1月14日发售。本作是一款第一人称生存恐怖游戏，玩家将从沉没的废墟和印斯茅斯的街道，坠入深渊中的蒸汽朋克都市深渊城，直至 R'lyeh 本身。 游戏中，玩家将用钩爪枪在沉没的建筑之间穿梭，在水下抵御海中的恐怖怪物，然后将战斗带到陆地上。使用灵感源自洛夫克拉夫特与蒸汽朋克的武器武装自己，用触手能力撕裂敌人，迎战把守前路的怪物首领。形势不利时，躲藏起来也不丢人。 同时，击倒的每一只怪物都会在收藏室中占有一席之地。这里陈列着怪物标本、武器展示、收集卡牌和隐藏收藏品。搜遍深渊的每一个角落吧，因为有些秘密只属于那些用心寻找的人。",
-   "img": "data/img/2026-12-22_30.jpg",
+   "img": "data/img/2026-12-22_52.jpg",
    "comment": ""
   },
   {
@@ -349,7 +569,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "cat": "世界",
    "ts": "2026-12-22T08:25:04+08:00",
    "sum": "從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。",
-   "img": "data/img/2026-12-22_34.jpg",
+   "img": "data/img/2026-12-22_56.jpg",
    "comment": ""
   },
   {
@@ -370,6 +590,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "ts": "2026-12-22T08:12:36+08:00",
    "sum": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "img": "",
+   "comment": ""
+  },
+  {
+   "t": "「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體",
+   "url": "https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-22T08:00:00+08:00",
+   "sum": "吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。",
+   "img": "data/img/2026-12-22_59.jpg",
    "comment": ""
   },
   {
@@ -401,164 +631,16 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-22"]={
    "sum": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "img": "",
    "comment": ""
+  },
+  {
+   "t": "darktable 5.8.0 释出",
+   "url": "https://www.solidot.org/story?sid=86226",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-22T00:27:57+08:00",
+   "sum": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP)服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版 …（截断，全文见原文）",
+   "img": "",
+   "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "白小纯芭莎男士开售",
-    "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB%E5%BC%80%E5%94%AE",
-    "heat": "128万"
-   },
-   {
-    "t": "公司让41名员工替公司贷款5000万",
-    "url": "https://s.weibo.com/weibo?q=%E5%85%AC%E5%8F%B8%E8%AE%A941%E5%90%8D%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%B4%B7%E6%AC%BE5000%E4%B8%87",
-    "heat": "122万"
-   },
-   {
-    "t": "中央农村工作会议释放多重信号",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7",
-    "heat": "72万"
-   },
-   {
-    "t": "咸鱼飞升",
-    "url": "https://s.weibo.com/weibo?q=%E5%92%B8%E9%B1%BC%E9%A3%9E%E5%8D%87",
-    "heat": "72万"
-   },
-   {
-    "t": "曝杜兰特粗口回复耐克",
-    "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%9D%9C%E5%85%B0%E7%89%B9%E7%B2%97%E5%8F%A3%E5%9B%9E%E5%A4%8D%E8%80%90%E5%85%8B",
-    "heat": "56万"
-   },
-   {
-    "t": "朋友圈把所有人塞进一个观众席",
-    "url": "https://s.weibo.com/weibo?q=%E6%9C%8B%E5%8F%8B%E5%9C%88%E6%8A%8A%E6%89%80%E6%9C%89%E4%BA%BA%E5%A1%9E%E8%BF%9B%E4%B8%80%E4%B8%AA%E8%A7%82%E4%BC%97%E5%B8%AD",
-    "heat": "50万"
-   },
-   {
-    "t": "青稚杂志",
-    "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%9D%82%E5%BF%97",
-    "heat": "49万"
-   },
-   {
-    "t": "PEL处罚该公开依据",
-    "url": "https://s.weibo.com/weibo?q=PEL%E5%A4%84%E7%BD%9A%E8%AF%A5%E5%85%AC%E5%BC%80%E4%BE%9D%E6%8D%AE",
-    "heat": "42万"
-   },
-   {
-    "t": "冬至",
-    "url": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3",
-    "heat": "41万"
-   },
-   {
-    "t": "东方跨年第一波阵容",
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%B3%A2%E9%98%B5%E5%AE%B9",
-    "heat": "41万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "来看年度挚爱想对你说的话",
-    "url": "https://search.bilibili.com/all?keyword=%E6%9D%A5%E7%9C%8B%E5%B9%B4%E5%BA%A6%E6%8C%9A%E7%88%B1%E6%83%B3%E5%AF%B9%E4%BD%A0%E8%AF%B4%E7%9A%84%E8%AF%9D",
-    "heat": ""
-   },
-   {
-    "t": "杨瀚森时隔26天再登场",
-    "url": "https://search.bilibili.com/all?keyword=%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%97%B6%E9%9A%9426%E5%A4%A9%E5%86%8D%E7%99%BB%E5%9C%BA",
-    "heat": ""
-   },
-   {
-    "t": "Kimi发布首个Flash模型",
-    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%8F%91%E5%B8%83%E9%A6%96%E4%B8%AAFlash%E6%A8%A1%E5%9E%8B",
-    "heat": ""
-   },
-   {
-    "t": "DeepSeek将向普通用户收费",
-    "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-    "heat": ""
-   },
-   {
-    "t": "蔡琴来B站了",
-    "url": "https://search.bilibili.com/all?keyword=%E8%94%A1%E7%90%B4%E6%9D%A5B%E7%AB%99%E4%BA%86",
-    "heat": ""
-   },
-   {
-    "t": "WBG官宣BABYBAY加入",
-    "url": "https://search.bilibili.com/all?keyword=WBG%E5%AE%98%E5%AE%A3BABYBAY%E5%8A%A0%E5%85%A5",
-    "heat": ""
-   },
-   {
-    "t": "毁灭博士处决复联",
-    "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E5%A4%84%E5%86%B3%E5%A4%8D%E8%81%94",
-    "heat": ""
-   },
-   {
-    "t": "冬至该听什么歌",
-    "url": "https://search.bilibili.com/all?keyword=%E5%86%AC%E8%87%B3%E8%AF%A5%E5%90%AC%E4%BB%80%E4%B9%88%E6%AD%8C",
-    "heat": ""
-   },
-   {
-    "t": "视频拆解星舰V3助推器回收流程",
-    "url": "https://search.bilibili.com/all?keyword=%E8%A7%86%E9%A2%91%E6%8B%86%E8%A7%A3%E6%98%9F%E8%88%B0V3%E5%8A%A9%E6%8E%A8%E5%99%A8%E5%9B%9E%E6%94%B6%E6%B5%81%E7%A8%8B",
-    "heat": ""
-   },
-   {
-    "t": "毁灭博士在复联里战力如何",
-    "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E5%9C%A8%E5%A4%8D%E8%81%94%E9%87%8C%E6%88%98%E5%8A%9B%E5%A6%82%E4%BD%95",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "踏雪送暖",
-    "url": "https://m.baidu.com/s?word=%E8%B8%8F%E9%9B%AA%E9%80%81%E6%9A%96&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "市民捞鱼发现古钱币 成都：请主动上交",
-    "url": "https://m.baidu.com/s?word=%E5%B8%82%E6%B0%91%E6%8D%9E%E9%B1%BC%E5%8F%91%E7%8E%B0%E5%8F%A4%E9%92%B1%E5%B8%81+%E6%88%90%E9%83%BD%EF%BC%9A%E8%AF%B7%E4%B8%BB%E5%8A%A8%E4%B8%8A%E4%BA%A4&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "金正恩：朝鲜进入应对威胁的战备态势",
-    "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%9C%9D%E9%B2%9C%E8%BF%9B%E5%85%A5%E5%BA%94%E5%AF%B9%E5%A8%81%E8%83%81%E7%9A%84%E6%88%98%E5%A4%87%E6%80%81%E5%8A%BF&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "冬至大如年 人间小团圆",
-    "url": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%A4%A7%E5%A6%82%E5%B9%B4+%E4%BA%BA%E9%97%B4%E5%B0%8F%E5%9B%A2%E5%9C%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "女童误饮液体去世 厂家：其父硬要的",
-    "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E5%8E%BB%E4%B8%96+%E5%8E%82%E5%AE%B6%EF%BC%9A%E5%85%B6%E7%88%B6%E7%A1%AC%E8%A6%81%E7%9A%84&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "冬至四不做五不吃",
-    "url": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "需半生还债！员工替公司背贷5000万",
-    "url": "https://m.baidu.com/s?word=%E9%9C%80%E5%8D%8A%E7%94%9F%E8%BF%98%E5%80%BA%EF%BC%81%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%83%8C%E8%B4%B75000%E4%B8%87&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "张雪峰女儿入座后仅她脚下有一片雪",
-    "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A5%B3%E5%84%BF%E5%85%A5%E5%BA%A7%E5%90%8E%E4%BB%85%E5%A5%B9%E8%84%9A%E4%B8%8B%E6%9C%89%E4%B8%80%E7%89%87%E9%9B%AA&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "100个名场面带你回顾2026",
-    "url": "https://m.baidu.com/s?word=100%E4%B8%AA%E5%90%8D%E5%9C%BA%E9%9D%A2%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "遭耐克解约 杜兰特：震惊且难过",
-    "url": "https://m.baidu.com/s?word=%E9%81%AD%E8%80%90%E5%85%8B%E8%A7%A3%E7%BA%A6+%E6%9D%9C%E5%85%B0%E7%89%B9%EF%BC%9A%E9%9C%87%E6%83%8A%E4%B8%94%E9%9A%BE%E8%BF%87&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };
