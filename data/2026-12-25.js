@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-25"]={
  "date": "2026-12-25",
- "updated": "11:23",
+ "updated": "10:52",
  "items": [
   {
    "t": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
