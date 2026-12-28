@@ -1,7 +1,97 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-27"]={
  "date": "2026-12-27",
- "updated": "10:52",
+ "updated": "11:21",
  "items": [
+  {
+   "t": "路边的野果怎么吃？听螳螂老师讲讲“野果子”",
+   "url": "https://www.gcores.com/radios/223719",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-27T23:00:00+08:00",
+   "sum": "本期时间轴制作：天行 聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？ 再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！",
+   "img": "data/img/2026-12-27_00.jpg",
+   "comment": ""
+  },
+  {
+   "t": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+   "url": "https://www.solidot.org/story?sid=86270",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-27T21:06:12+08:00",
+   "sum": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "三省堂年度词是被 AI 超越的 Gyurareru",
+   "url": "https://www.solidot.org/story?sid=86269",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-27T20:07:29+08:00",
+   "sum": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+   "url": "https://www.solidot.org/story?sid=86267",
+   "src": "Solidot",
+   "cat": "商业",
+   "ts": "2026-12-27T18:33:06+08:00",
+   "sum": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
+   "url": "https://www.gcores.com/videos/224067",
+   "src": "机核",
+   "cat": "游戏",
+   "ts": "2026-12-27T18:00:00+08:00",
+   "sum": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。 从独树一帜的美术表达、玩法深度与门槛的权衡，到长线运营与社区陪伴，在喧嚣的展台之外，他们各自给出了怎样的答案？ 机核出品行业纪录片《科隆在场》正片即将上线，先跟着这段预告片，回到2026年夏天的科隆现场。",
+   "img": "data/img/2026-12-27_04.jpg",
+   "comment": ""
+  },
+  {
+   "t": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+   "url": "https://www.solidot.org/story?sid=86266",
+   "src": "Solidot",
+   "cat": "科学",
+   "ts": "2026-12-27T17:47:53+08:00",
+   "sum": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清楚这第二个文件的具体用途。大部分安全软件目前尚未能正确识别该 .zip 文件为恶意程序。EZTV 不是近期唯一遭到攻击的下载站，Vimm’s Lair、Ziperto 等下载站都遭到了类似的攻击。攻击者被认为使用了自动化工具如 ARTEX。",
+   "img": "",
+   "comment": ""
+  },
+  {
+   "t": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+   "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-27T14:15:03+08:00",
+   "sum": "在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。",
+   "img": "data/img/2026-12-27_06.jpg",
+   "comment": ""
+  },
+  {
+   "t": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+   "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+   "src": "BBC中文",
+   "cat": "世界",
+   "ts": "2026-12-27T11:19:38+08:00",
+   "sum": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+   "img": "data/img/2026-12-27_07.jpg",
+   "comment": ""
+  },
+  {
+   "t": "鸿蒙的第一个 1 亿，属于谁？",
+   "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+   "src": "爱范儿",
+   "cat": "科技",
+   "ts": "2026-12-27T11:00:43+08:00",
+   "sum": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "img": "",
+   "comment": ""
+  },
   {
    "t": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
    "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
@@ -9,7 +99,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-27"]={
    "cat": "世界",
    "ts": "2026-12-27T10:33:03+08:00",
    "sum": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
-   "img": "data/img/2026-12-27_00.jpg",
+   "img": "data/img/2026-12-27_09.jpg",
    "comment": ""
   },
   {
@@ -139,7 +229,7 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-27"]={
    "cat": "世界",
    "ts": "2026-12-27T10:05:49+08:00",
    "sum": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
-   "img": "data/img/2026-12-27_13.jpg",
+   "img": "data/img/2026-12-27_22.jpg",
    "comment": ""
   },
   {
@@ -279,166 +369,8 @@ window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-27"]={
    "cat": "游戏",
    "ts": "2026-12-27T08:45:00+08:00",
    "sum": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月27日】 <《UNBEATABLE》> 【12月26日】 <《死亡循环》> 【12月25日】 <《星之海：日落版》> 【12月24日】 <《Fortune Seller》> 【12月23日】 <《抓抓地牢》免费领> 【12月22日】 <《我在地府打麻将》免费领> 【12月21日】 <《守墓人》免费领> 【12月20日】 <《千年抵抗》> 【12 …（截断，全文见原文）",
-   "img": "data/img/2026-12-27_27.webp",
+   "img": "data/img/2026-12-27_36.webp",
    "comment": ""
   }
- ],
- "hot": {
-  "微博": [
-   {
-    "t": "鲜牛肉43元一斤卤好只卖39块9",
-    "url": "https://s.weibo.com/weibo?q=%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979",
-    "heat": "111万"
-   },
-   {
-    "t": "幽门螺杆菌致癌量排名第一",
-    "url": "https://s.weibo.com/weibo?q=%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80",
-    "heat": "81万"
-   },
-   {
-    "t": "我国日均token调用量突破1200万亿",
-    "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%97%A5%E5%9D%87token%E8%B0%83%E7%94%A8%E9%87%8F%E7%AA%81%E7%A0%B41200%E4%B8%87%E4%BA%BF",
-    "heat": "64万"
-   },
-   {
-    "t": "古巴已进入备战状态",
-    "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81",
-    "heat": "39万"
-   },
-   {
-    "t": "50多家支付机构遭AI黑客入侵",
-    "url": "https://s.weibo.com/weibo?q=50%E5%A4%9A%E5%AE%B6%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84%E9%81%ADAI%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5",
-    "heat": "38万"
-   },
-   {
-    "t": "紫色大丽花辛丽花怀孕",
-    "url": "https://s.weibo.com/weibo?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E8%BE%9B%E4%B8%BD%E8%8A%B1%E6%80%80%E5%AD%95",
-    "heat": "30万"
-   },
-   {
-    "t": "NBA回应杨瀚森出战3分20秒贡献1助攻",
-    "url": "https://s.weibo.com/weibo?q=NBA%E5%9B%9E%E5%BA%94%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%87%BA%E6%88%983%E5%88%8620%E7%A7%92%E8%B4%A1%E7%8C%AE1%E5%8A%A9%E6%94%BB",
-    "heat": "25万"
-   },
-   {
-    "t": "我国近一半人感染幽门螺杆菌",
-    "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C",
-    "heat": "23万"
-   },
-   {
-    "t": "孙凡清时隔两年复出哭戏的表现力",
-    "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%87%A1%E6%B8%85%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B4%E5%A4%8D%E5%87%BA%E5%93%AD%E6%88%8F%E7%9A%84%E8%A1%A8%E7%8E%B0%E5%8A%9B",
-    "heat": "22万"
-   },
-   {
-    "t": "玉溪地震",
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%89%E6%BA%AA%E5%9C%B0%E9%9C%87",
-    "heat": "22万"
-   }
-  ],
-  "B站": [
-   {
-    "t": "DeepSeek Harness发布新版本",
-    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Harness%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88%E6%9C%AC",
-    "heat": ""
-   },
-   {
-    "t": "T1将对阵WBG",
-    "url": "https://search.bilibili.com/all?keyword=T1%E5%B0%86%E5%AF%B9%E9%98%B5WBG",
-    "heat": ""
-   },
-   {
-    "t": "再看亿遍你的2026年度报告",
-    "url": "https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%842026%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
-    "heat": ""
-   },
-   {
-    "t": "猫和老鼠在B站跨晚后台打起来了",
-    "url": "https://search.bilibili.com/all?keyword=%E7%8C%AB%E5%92%8C%E8%80%81%E9%BC%A0%E5%9C%A8B%E7%AB%99%E8%B7%A8%E6%99%9A%E5%90%8E%E5%8F%B0%E6%89%93%E8%B5%B7%E6%9D%A5%E4%BA%86",
-    "heat": ""
-   },
-   {
-    "t": "拉宏桑给俄罗斯朋友送年度礼物了",
-    "url": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E7%BB%99%E4%BF%84%E7%BD%97%E6%96%AF%E6%9C%8B%E5%8F%8B%E9%80%81%E5%B9%B4%E5%BA%A6%E7%A4%BC%E7%89%A9%E4%BA%86",
-    "heat": ""
-   },
-   {
-    "t": "国宝子弹库帛书回归祖国",
-    "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E5%AE%9D%E5%AD%90%E5%BC%B9%E5%BA%93%E5%B8%9B%E4%B9%A6%E5%9B%9E%E5%BD%92%E7%A5%96%E5%9B%BD",
-    "heat": ""
-   },
-   {
-    "t": "2026发生了哪些大事件",
-    "url": "https://search.bilibili.com/all?keyword=2026%E5%8F%91%E7%94%9F%E4%BA%86%E5%93%AA%E4%BA%9B%E5%A4%A7%E4%BA%8B%E4%BB%B6",
-    "heat": ""
-   },
-   {
-    "t": "北京地铁22号线发车",
-    "url": "https://search.bilibili.com/all?keyword=%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E5%8F%91%E8%BD%A6",
-    "heat": ""
-   },
-   {
-    "t": "美军核威慑背后有多少丑闻",
-    "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%86%9B%E6%A0%B8%E5%A8%81%E6%85%91%E8%83%8C%E5%90%8E%E6%9C%89%E5%A4%9A%E5%B0%91%E4%B8%91%E9%97%BB",
-    "heat": ""
-   },
-   {
-    "t": "终极L猜想或已被人类证伪",
-    "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9E%81L%E7%8C%9C%E6%83%B3%E6%88%96%E5%B7%B2%E8%A2%AB%E4%BA%BA%E7%B1%BB%E8%AF%81%E4%BC%AA",
-    "heat": ""
-   }
-  ],
-  "百度": [
-   {
-    "t": "习近平主席的2026外交足迹",
-    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "上海近7000人赶考网约车证",
-    "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E8%BF%917000%E4%BA%BA%E8%B5%B6%E8%80%83%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%AF%81&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "上海冻到发紫了",
-    "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E5%86%BB%E5%88%B0%E5%8F%91%E7%B4%AB%E4%BA%86&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "一组数据看2026中国向上的轨迹",
-    "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "明年续保交强险 保单可能多一笔钱",
-    "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4%E7%BB%AD%E4%BF%9D%E4%BA%A4%E5%BC%BA%E9%99%A9+%E4%BF%9D%E5%8D%95%E5%8F%AF%E8%83%BD%E5%A4%9A%E4%B8%80%E7%AC%94%E9%92%B1&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "河南一服装厂卖平价羽绒服爆火",
-    "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E6%9C%8D%E8%A3%85%E5%8E%82%E5%8D%96%E5%B9%B3%E4%BB%B7%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%88%86%E7%81%AB&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "男子追女同事被拒 换号撮合后骗钱",
-    "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%BF%BD%E5%A5%B3%E5%90%8C%E4%BA%8B%E8%A2%AB%E6%8B%92+%E6%8D%A2%E5%8F%B7%E6%92%AE%E5%90%88%E5%90%8E%E9%AA%97%E9%92%B1&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "黑客用AI攻击多家银企直联支付账户",
-    "url": "https://m.baidu.com/s?word=%E9%BB%91%E5%AE%A2%E7%94%A8AI%E6%94%BB%E5%87%BB%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E6%94%AF%E4%BB%98%E8%B4%A6%E6%88%B7&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "女子持小刀进超市划破20多袋大米",
-    "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E6%8C%81%E5%B0%8F%E5%88%80%E8%BF%9B%E8%B6%85%E5%B8%82%E5%88%92%E7%A0%B420%E5%A4%9A%E8%A2%8B%E5%A4%A7%E7%B1%B3&sa=fyb_news",
-    "heat": ""
-   },
-   {
-    "t": "丹东4天售罄两万斤滞销南果梨",
-    "url": "https://m.baidu.com/s?word=%E4%B8%B9%E4%B8%9C4%E5%A4%A9%E5%94%AE%E7%BD%84%E4%B8%A4%E4%B8%87%E6%96%A4%E6%BB%9E%E9%94%80%E5%8D%97%E6%9E%9C%E6%A2%A8&sa=fyb_news",
-    "heat": ""
-   }
-  ]
- }
+ ]
 };

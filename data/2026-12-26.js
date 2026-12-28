@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-26"]={
  "date": "2026-12-26",
- "updated": "10:52",
+ "updated": "11:21",
  "items": [
   {
    "t": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
