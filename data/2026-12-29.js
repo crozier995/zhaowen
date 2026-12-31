@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-29"]={
  "date": "2026-12-29",
- "updated": "11:45",
+ "updated": "11:54",
  "items": [
   {
    "t": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
