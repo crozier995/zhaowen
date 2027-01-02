@@ -1,6 +1,6 @@
 window.EDITIONS=window.EDITIONS||{};EDITIONS["2026-12-31"]={
  "date": "2026-12-31",
- "updated": "12:04",
+ "updated": "11:42",
  "items": [
   {
    "t": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
